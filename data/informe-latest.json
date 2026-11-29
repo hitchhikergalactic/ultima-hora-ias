@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-28T16:45:03.275Z",
+  "generado": "2026-11-29T16:51:14.821Z",
   "ventanaDias": 7,
   "feeds": [
     {
@@ -20,37 +20,44 @@
     {
       "nombre": "Anthropic (Google News)",
       "categoria": "laboratorio",
-      "items": 50
+      "items": 0,
+      "error": "Status code 503"
     },
     {
       "nombre": "OpenAI (Google News)",
       "categoria": "laboratorio",
-      "items": 50
+      "items": 0,
+      "error": "Status code 503"
     },
     {
       "nombre": "Google DeepMind (Google News)",
       "categoria": "laboratorio",
-      "items": 27
+      "items": 0,
+      "error": "Status code 503"
     },
     {
       "nombre": "Meta AI (Google News)",
       "categoria": "laboratorio",
-      "items": 50
+      "items": 0,
+      "error": "Status code 503"
     },
     {
       "nombre": "xAI (Google News)",
       "categoria": "laboratorio",
-      "items": 50
+      "items": 0,
+      "error": "Status code 503"
     },
     {
       "nombre": "Moonshot (Google News)",
       "categoria": "laboratorio",
-      "items": 32
+      "items": 0,
+      "error": "Status code 503"
     },
     {
       "nombre": "DeepSeek (Google News)",
       "categoria": "laboratorio",
-      "items": 50
+      "items": 0,
+      "error": "Status code 503"
     },
     {
       "nombre": "METR",
@@ -60,7 +67,8 @@
     {
       "nombre": "Epoch AI (Google News)",
       "categoria": "seguridad",
-      "items": 50
+      "items": 0,
+      "error": "Status code 503"
     },
     {
       "nombre": "Alignment Forum",
@@ -95,27 +103,32 @@
     {
       "nombre": "Helen Toner (Google News)",
       "categoria": "seguridad",
-      "items": 8
+      "items": 0,
+      "error": "Status code 503"
     },
     {
       "nombre": "Miles Brundage (Google News)",
       "categoria": "seguridad",
-      "items": 7
+      "items": 0,
+      "error": "Status code 503"
     },
     {
       "nombre": "GovAI (Google News)",
       "categoria": "seguridad",
-      "items": 2
+      "items": 0,
+      "error": "Status code 503"
     },
     {
       "nombre": "Apollo Research (Google News)",
       "categoria": "seguridad",
-      "items": 10
+      "items": 0,
+      "error": "Status code 503"
     },
     {
       "nombre": "AI Security Institute (Google News)",
       "categoria": "seguridad",
-      "items": 14
+      "items": 0,
+      "error": "Status code 503"
     },
     {
       "nombre": "AI Safety Newsletter (CAIS)",
@@ -203,30 +216,58 @@
       "items": 34
     }
   ],
-  "feedsVacios": [],
-  "feedsCaidos": [],
+  "feedsVacios": [
+    "Anthropic (Google News)",
+    "OpenAI (Google News)",
+    "Google DeepMind (Google News)",
+    "Meta AI (Google News)",
+    "xAI (Google News)",
+    "Moonshot (Google News)",
+    "DeepSeek (Google News)",
+    "Epoch AI (Google News)",
+    "Helen Toner (Google News)",
+    "Miles Brundage (Google News)",
+    "GovAI (Google News)",
+    "Apollo Research (Google News)",
+    "AI Security Institute (Google News)"
+  ],
+  "feedsCaidos": [
+    "Anthropic (Google News)",
+    "OpenAI (Google News)",
+    "Google DeepMind (Google News)",
+    "Meta AI (Google News)",
+    "xAI (Google News)",
+    "Moonshot (Google News)",
+    "DeepSeek (Google News)",
+    "Epoch AI (Google News)",
+    "Helen Toner (Google News)",
+    "Miles Brundage (Google News)",
+    "GovAI (Google News)",
+    "Apollo Research (Google News)",
+    "AI Security Institute (Google News)"
+  ],
   "ultimas24h": {
-    "enFeeds": 57,
-    "quePasanFiltro": 37,
-    "publicadas": 35
+    "enFeeds": 32,
+    "quePasanFiltro": 16,
+    "publicadas": 16
   },
   "descartes": {
-    "sinFecha": 0,
-    "fueraDeVentana": 604,
-    "prensaSinCoincidencia": 154,
-    "duplicadas": 11,
+    "sinFecha": 1,
+    "fueraDeVentana": 397,
+    "prensaSinCoincidencia": 151,
+    "duplicadas": 0,
     "duplicadasTrasTraducir": 0
   },
   "traduccion": {
     "modelo": "claude-haiku-4-5-20251001",
-    "yaEnEspanol": 12,
-    "deCache": 199,
-    "traducidas": 50,
-    "fallidas": 0,
-    "llamadas": 2,
+    "yaEnEspanol": 11,
+    "deCache": 54,
+    "traducidas": 0,
+    "fallidas": 16,
+    "llamadas": 1,
     "tokens": {
-      "entrada": 5398,
-      "salida": 5379
+      "entrada": 3130,
+      "salida": 3329
     }
   }
 }
