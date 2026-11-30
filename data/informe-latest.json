@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-29T16:51:14.821Z",
+  "generado": "2026-11-30T21:03:58.073Z",
   "ventanaDias": 7,
   "feeds": [
     {
@@ -20,44 +20,37 @@
     {
       "nombre": "Anthropic (Google News)",
       "categoria": "laboratorio",
-      "items": 0,
-      "error": "Status code 503"
+      "items": 50
     },
     {
       "nombre": "OpenAI (Google News)",
       "categoria": "laboratorio",
-      "items": 0,
-      "error": "Status code 503"
+      "items": 50
     },
     {
       "nombre": "Google DeepMind (Google News)",
       "categoria": "laboratorio",
-      "items": 0,
-      "error": "Status code 503"
+      "items": 34
     },
     {
       "nombre": "Meta AI (Google News)",
       "categoria": "laboratorio",
-      "items": 0,
-      "error": "Status code 503"
+      "items": 30
     },
     {
       "nombre": "xAI (Google News)",
       "categoria": "laboratorio",
-      "items": 0,
-      "error": "Status code 503"
+      "items": 39
     },
     {
       "nombre": "Moonshot (Google News)",
       "categoria": "laboratorio",
-      "items": 0,
-      "error": "Status code 503"
+      "items": 50
     },
     {
       "nombre": "DeepSeek (Google News)",
       "categoria": "laboratorio",
-      "items": 0,
-      "error": "Status code 503"
+      "items": 50
     },
     {
       "nombre": "METR",
@@ -67,8 +60,7 @@
     {
       "nombre": "Epoch AI (Google News)",
       "categoria": "seguridad",
-      "items": 0,
-      "error": "Status code 503"
+      "items": 39
     },
     {
       "nombre": "Alignment Forum",
@@ -103,32 +95,27 @@
     {
       "nombre": "Helen Toner (Google News)",
       "categoria": "seguridad",
-      "items": 0,
-      "error": "Status code 503"
+      "items": 10
     },
     {
       "nombre": "Miles Brundage (Google News)",
       "categoria": "seguridad",
-      "items": 0,
-      "error": "Status code 503"
+      "items": 9
     },
     {
       "nombre": "GovAI (Google News)",
       "categoria": "seguridad",
-      "items": 0,
-      "error": "Status code 503"
+      "items": 3
     },
     {
       "nombre": "Apollo Research (Google News)",
       "categoria": "seguridad",
-      "items": 0,
-      "error": "Status code 503"
+      "items": 10
     },
     {
       "nombre": "AI Security Institute (Google News)",
       "categoria": "seguridad",
-      "items": 0,
-      "error": "Status code 503"
+      "items": 22
     },
     {
       "nombre": "AI Safety Newsletter (CAIS)",
@@ -173,7 +160,7 @@
     {
       "nombre": "The New York Times",
       "categoria": "prensa",
-      "items": 23
+      "items": 20
     },
     {
       "nombre": "Financial Times AI",
@@ -216,58 +203,30 @@
       "items": 34
     }
   ],
-  "feedsVacios": [
-    "Anthropic (Google News)",
-    "OpenAI (Google News)",
-    "Google DeepMind (Google News)",
-    "Meta AI (Google News)",
-    "xAI (Google News)",
-    "Moonshot (Google News)",
-    "DeepSeek (Google News)",
-    "Epoch AI (Google News)",
-    "Helen Toner (Google News)",
-    "Miles Brundage (Google News)",
-    "GovAI (Google News)",
-    "Apollo Research (Google News)",
-    "AI Security Institute (Google News)"
-  ],
-  "feedsCaidos": [
-    "Anthropic (Google News)",
-    "OpenAI (Google News)",
-    "Google DeepMind (Google News)",
-    "Meta AI (Google News)",
-    "xAI (Google News)",
-    "Moonshot (Google News)",
-    "DeepSeek (Google News)",
-    "Epoch AI (Google News)",
-    "Helen Toner (Google News)",
-    "Miles Brundage (Google News)",
-    "GovAI (Google News)",
-    "Apollo Research (Google News)",
-    "AI Security Institute (Google News)"
-  ],
+  "feedsVacios": [],
+  "feedsCaidos": [],
   "ultimas24h": {
-    "enFeeds": 32,
-    "quePasanFiltro": 16,
-    "publicadas": 16
+    "enFeeds": 166,
+    "quePasanFiltro": 117,
+    "publicadas": 110
   },
   "descartes": {
     "sinFecha": 1,
-    "fueraDeVentana": 397,
-    "prensaSinCoincidencia": 151,
-    "duplicadas": 0,
+    "fueraDeVentana": 593,
+    "prensaSinCoincidencia": 144,
+    "duplicadas": 12,
     "duplicadasTrasTraducir": 0
   },
   "traduccion": {
     "modelo": "claude-haiku-4-5-20251001",
     "yaEnEspanol": 11,
-    "deCache": 54,
-    "traducidas": 0,
-    "fallidas": 16,
-    "llamadas": 1,
+    "deCache": 116,
+    "traducidas": 146,
+    "fallidas": 0,
+    "llamadas": 4,
     "tokens": {
-      "entrada": 3130,
-      "salida": 3329
+      "entrada": 11505,
+      "salida": 12002
     }
   }
 }
