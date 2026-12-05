@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-04T16:47:15.378Z",
+  "generado": "2026-12-05T16:57:17.107Z",
   "ventanaDias": 7,
   "feeds": [
     {
@@ -30,7 +30,7 @@
     {
       "nombre": "Google DeepMind (Google News)",
       "categoria": "laboratorio",
-      "items": 32
+      "items": 50
     },
     {
       "nombre": "Meta AI (Google News)",
@@ -40,12 +40,12 @@
     {
       "nombre": "xAI (Google News)",
       "categoria": "laboratorio",
-      "items": 30
+      "items": 50
     },
     {
       "nombre": "Moonshot (Google News)",
       "categoria": "laboratorio",
-      "items": 42
+      "items": 39
     },
     {
       "nombre": "DeepSeek (Google News)",
@@ -60,7 +60,7 @@
     {
       "nombre": "Epoch AI (Google News)",
       "categoria": "seguridad",
-      "items": 22
+      "items": 24
     },
     {
       "nombre": "Alignment Forum",
@@ -100,22 +100,22 @@
     {
       "nombre": "Miles Brundage (Google News)",
       "categoria": "seguridad",
-      "items": 10
+      "items": 9
     },
     {
       "nombre": "GovAI (Google News)",
       "categoria": "seguridad",
-      "items": 10
+      "items": 12
     },
     {
       "nombre": "Apollo Research (Google News)",
       "categoria": "seguridad",
-      "items": 7
+      "items": 29
     },
     {
       "nombre": "AI Security Institute (Google News)",
       "categoria": "seguridad",
-      "items": 29
+      "items": 50
     },
     {
       "nombre": "AI Safety Newsletter (CAIS)",
@@ -160,7 +160,7 @@
     {
       "nombre": "The New York Times",
       "categoria": "prensa",
-      "items": 33
+      "items": 37
     },
     {
       "nombre": "Financial Times AI",
@@ -206,27 +206,27 @@
   "feedsVacios": [],
   "feedsCaidos": [],
   "ultimas24h": {
-    "enFeeds": 160,
-    "quePasanFiltro": 112,
-    "publicadas": 104
+    "enFeeds": 122,
+    "quePasanFiltro": 83,
+    "publicadas": 78
   },
   "descartes": {
     "sinFecha": 0,
-    "fueraDeVentana": 474,
-    "prensaSinCoincidencia": 156,
-    "duplicadas": 20,
+    "fueraDeVentana": 485,
+    "prensaSinCoincidencia": 166,
+    "duplicadas": 23,
     "duplicadasTrasTraducir": 0
   },
   "traduccion": {
     "modelo": "claude-haiku-4-5-20251001",
-    "yaEnEspanol": 24,
-    "deCache": 195,
-    "traducidas": 163,
+    "yaEnEspanol": 23,
+    "deCache": 306,
+    "traducidas": 114,
     "fallidas": 0,
-    "llamadas": 5,
+    "llamadas": 3,
     "tokens": {
-      "entrada": 12884,
-      "salida": 13356
+      "entrada": 8649,
+      "salida": 9052
     }
   }
 }
