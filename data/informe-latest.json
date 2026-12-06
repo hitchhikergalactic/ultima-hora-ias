@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-05T16:57:17.107Z",
+  "generado": "2026-12-06T16:55:51.772Z",
   "ventanaDias": 7,
   "feeds": [
     {
@@ -60,7 +60,7 @@
     {
       "nombre": "Epoch AI (Google News)",
       "categoria": "seguridad",
-      "items": 24
+      "items": 22
     },
     {
       "nombre": "Alignment Forum",
@@ -105,7 +105,7 @@
     {
       "nombre": "GovAI (Google News)",
       "categoria": "seguridad",
-      "items": 12
+      "items": 10
     },
     {
       "nombre": "Apollo Research (Google News)",
@@ -160,7 +160,7 @@
     {
       "nombre": "The New York Times",
       "categoria": "prensa",
-      "items": 37
+      "items": 38
     },
     {
       "nombre": "Financial Times AI",
@@ -200,33 +200,33 @@
     {
       "nombre": "BBC Mundo",
       "categoria": "prensa",
-      "items": 34
+      "items": 35
     }
   ],
   "feedsVacios": [],
   "feedsCaidos": [],
   "ultimas24h": {
-    "enFeeds": 122,
-    "quePasanFiltro": 83,
-    "publicadas": 78
+    "enFeeds": 72,
+    "quePasanFiltro": 54,
+    "publicadas": 48
   },
   "descartes": {
     "sinFecha": 0,
-    "fueraDeVentana": 485,
-    "prensaSinCoincidencia": 166,
-    "duplicadas": 23,
+    "fueraDeVentana": 469,
+    "prensaSinCoincidencia": 169,
+    "duplicadas": 24,
     "duplicadasTrasTraducir": 0
   },
   "traduccion": {
     "modelo": "claude-haiku-4-5-20251001",
-    "yaEnEspanol": 23,
-    "deCache": 306,
-    "traducidas": 114,
+    "yaEnEspanol": 24,
+    "deCache": 349,
+    "traducidas": 80,
     "fallidas": 0,
-    "llamadas": 3,
+    "llamadas": 2,
     "tokens": {
-      "entrada": 8649,
-      "salida": 9052
+      "entrada": 6224,
+      "salida": 6406
     }
   }
 }
