@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-06T16:55:51.772Z",
+  "generado": "2026-12-07T21:37:57.332Z",
   "ventanaDias": 7,
   "feeds": [
     {
@@ -45,7 +45,7 @@
     {
       "nombre": "Moonshot (Google News)",
       "categoria": "laboratorio",
-      "items": 39
+      "items": 35
     },
     {
       "nombre": "DeepSeek (Google News)",
@@ -60,7 +60,7 @@
     {
       "nombre": "Epoch AI (Google News)",
       "categoria": "seguridad",
-      "items": 22
+      "items": 24
     },
     {
       "nombre": "Alignment Forum",
@@ -95,7 +95,7 @@
     {
       "nombre": "Helen Toner (Google News)",
       "categoria": "seguridad",
-      "items": 10
+      "items": 6
     },
     {
       "nombre": "Miles Brundage (Google News)",
@@ -105,12 +105,12 @@
     {
       "nombre": "GovAI (Google News)",
       "categoria": "seguridad",
-      "items": 10
+      "items": 8
     },
     {
       "nombre": "Apollo Research (Google News)",
       "categoria": "seguridad",
-      "items": 29
+      "items": 14
     },
     {
       "nombre": "AI Security Institute (Google News)",
@@ -160,7 +160,7 @@
     {
       "nombre": "The New York Times",
       "categoria": "prensa",
-      "items": 38
+      "items": 40
     },
     {
       "nombre": "Financial Times AI",
@@ -200,33 +200,33 @@
     {
       "nombre": "BBC Mundo",
       "categoria": "prensa",
-      "items": 35
+      "items": 34
     }
   ],
   "feedsVacios": [],
   "feedsCaidos": [],
   "ultimas24h": {
-    "enFeeds": 72,
-    "quePasanFiltro": 54,
-    "publicadas": 48
+    "enFeeds": 103,
+    "quePasanFiltro": 64,
+    "publicadas": 62
   },
   "descartes": {
     "sinFecha": 0,
     "fueraDeVentana": 469,
-    "prensaSinCoincidencia": 169,
-    "duplicadas": 24,
+    "prensaSinCoincidencia": 173,
+    "duplicadas": 26,
     "duplicadasTrasTraducir": 0
   },
   "traduccion": {
     "modelo": "claude-haiku-4-5-20251001",
-    "yaEnEspanol": 24,
-    "deCache": 349,
-    "traducidas": 80,
+    "yaEnEspanol": 21,
+    "deCache": 293,
+    "traducidas": 111,
     "fallidas": 0,
-    "llamadas": 2,
+    "llamadas": 3,
     "tokens": {
-      "entrada": 6224,
-      "salida": 6406
+      "entrada": 8356,
+      "salida": 7843
     }
   }
 }
