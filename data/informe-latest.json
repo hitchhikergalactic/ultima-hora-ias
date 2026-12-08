@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-07T21:37:57.332Z",
+  "generado": "2026-12-08T20:10:16.791Z",
   "ventanaDias": 7,
   "feeds": [
     {
@@ -45,7 +45,7 @@
     {
       "nombre": "Moonshot (Google News)",
       "categoria": "laboratorio",
-      "items": 35
+      "items": 44
     },
     {
       "nombre": "DeepSeek (Google News)",
@@ -60,7 +60,7 @@
     {
       "nombre": "Epoch AI (Google News)",
       "categoria": "seguridad",
-      "items": 24
+      "items": 25
     },
     {
       "nombre": "Alignment Forum",
@@ -105,12 +105,12 @@
     {
       "nombre": "GovAI (Google News)",
       "categoria": "seguridad",
-      "items": 8
+      "items": 7
     },
     {
       "nombre": "Apollo Research (Google News)",
       "categoria": "seguridad",
-      "items": 14
+      "items": 9
     },
     {
       "nombre": "AI Security Institute (Google News)",
@@ -160,7 +160,7 @@
     {
       "nombre": "The New York Times",
       "categoria": "prensa",
-      "items": 40
+      "items": 43
     },
     {
       "nombre": "Financial Times AI",
@@ -206,13 +206,13 @@
   "feedsVacios": [],
   "feedsCaidos": [],
   "ultimas24h": {
-    "enFeeds": 103,
-    "quePasanFiltro": 64,
-    "publicadas": 62
+    "enFeeds": 152,
+    "quePasanFiltro": 94,
+    "publicadas": 87
   },
   "descartes": {
     "sinFecha": 0,
-    "fueraDeVentana": 469,
+    "fueraDeVentana": 494,
     "prensaSinCoincidencia": 173,
     "duplicadas": 26,
     "duplicadasTrasTraducir": 0
@@ -220,13 +220,13 @@
   "traduccion": {
     "modelo": "claude-haiku-4-5-20251001",
     "yaEnEspanol": 21,
-    "deCache": 293,
-    "traducidas": 111,
+    "deCache": 283,
+    "traducidas": 103,
     "fallidas": 0,
     "llamadas": 3,
     "tokens": {
-      "entrada": 8356,
-      "salida": 7843
+      "entrada": 8750,
+      "salida": 9366
     }
   }
 }
