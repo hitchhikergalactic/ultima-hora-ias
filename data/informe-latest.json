@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-08T20:10:16.791Z",
+  "generado": "2026-12-09T23:16:55.363Z",
   "ventanaDias": 7,
   "feeds": [
     {
@@ -60,7 +60,7 @@
     {
       "nombre": "Epoch AI (Google News)",
       "categoria": "seguridad",
-      "items": 25
+      "items": 26
     },
     {
       "nombre": "Alignment Forum",
@@ -95,7 +95,7 @@
     {
       "nombre": "Helen Toner (Google News)",
       "categoria": "seguridad",
-      "items": 6
+      "items": 5
     },
     {
       "nombre": "Miles Brundage (Google News)",
@@ -160,7 +160,7 @@
     {
       "nombre": "The New York Times",
       "categoria": "prensa",
-      "items": 43
+      "items": 39
     },
     {
       "nombre": "Financial Times AI",
@@ -206,27 +206,27 @@
   "feedsVacios": [],
   "feedsCaidos": [],
   "ultimas24h": {
-    "enFeeds": 152,
-    "quePasanFiltro": 94,
-    "publicadas": 87
+    "enFeeds": 142,
+    "quePasanFiltro": 91,
+    "publicadas": 85
   },
   "descartes": {
     "sinFecha": 0,
-    "fueraDeVentana": 494,
-    "prensaSinCoincidencia": 173,
-    "duplicadas": 26,
+    "fueraDeVentana": 514,
+    "prensaSinCoincidencia": 159,
+    "duplicadas": 30,
     "duplicadasTrasTraducir": 0
   },
   "traduccion": {
     "modelo": "claude-haiku-4-5-20251001",
-    "yaEnEspanol": 21,
-    "deCache": 283,
-    "traducidas": 103,
+    "yaEnEspanol": 28,
+    "deCache": 256,
+    "traducidas": 109,
     "fallidas": 0,
     "llamadas": 3,
     "tokens": {
-      "entrada": 8750,
-      "salida": 9366
+      "entrada": 8847,
+      "salida": 9053
     }
   }
 }
