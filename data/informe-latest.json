@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-09T23:16:55.363Z",
+  "generado": "2026-12-11T01:21:15.404Z",
   "ventanaDias": 7,
   "feeds": [
     {
@@ -45,7 +45,7 @@
     {
       "nombre": "Moonshot (Google News)",
       "categoria": "laboratorio",
-      "items": 44
+      "items": 50
     },
     {
       "nombre": "DeepSeek (Google News)",
@@ -60,7 +60,7 @@
     {
       "nombre": "Epoch AI (Google News)",
       "categoria": "seguridad",
-      "items": 26
+      "items": 27
     },
     {
       "nombre": "Alignment Forum",
@@ -95,22 +95,22 @@
     {
       "nombre": "Helen Toner (Google News)",
       "categoria": "seguridad",
-      "items": 5
+      "items": 6
     },
     {
       "nombre": "Miles Brundage (Google News)",
       "categoria": "seguridad",
-      "items": 9
+      "items": 8
     },
     {
       "nombre": "GovAI (Google News)",
       "categoria": "seguridad",
-      "items": 7
+      "items": 11
     },
     {
       "nombre": "Apollo Research (Google News)",
       "categoria": "seguridad",
-      "items": 9
+      "items": 8
     },
     {
       "nombre": "AI Security Institute (Google News)",
@@ -160,7 +160,7 @@
     {
       "nombre": "The New York Times",
       "categoria": "prensa",
-      "items": 39
+      "items": 32
     },
     {
       "nombre": "Financial Times AI",
@@ -200,33 +200,33 @@
     {
       "nombre": "BBC Mundo",
       "categoria": "prensa",
-      "items": 34
+      "items": 33
     }
   ],
   "feedsVacios": [],
   "feedsCaidos": [],
   "ultimas24h": {
-    "enFeeds": 142,
-    "quePasanFiltro": 91,
-    "publicadas": 85
+    "enFeeds": 133,
+    "quePasanFiltro": 76,
+    "publicadas": 73
   },
   "descartes": {
     "sinFecha": 0,
-    "fueraDeVentana": 514,
-    "prensaSinCoincidencia": 159,
-    "duplicadas": 30,
+    "fueraDeVentana": 569,
+    "prensaSinCoincidencia": 164,
+    "duplicadas": 22,
     "duplicadasTrasTraducir": 0
   },
   "traduccion": {
     "modelo": "claude-haiku-4-5-20251001",
-    "yaEnEspanol": 28,
-    "deCache": 256,
-    "traducidas": 109,
+    "yaEnEspanol": 22,
+    "deCache": 231,
+    "traducidas": 90,
     "fallidas": 0,
     "llamadas": 3,
     "tokens": {
-      "entrada": 8847,
-      "salida": 9053
+      "entrada": 7759,
+      "salida": 7848
     }
   }
 }
