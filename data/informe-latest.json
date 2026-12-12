@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-12T01:19:59.956Z",
+  "generado": "2026-12-12T23:54:19.763Z",
   "ventanaDias": 7,
   "feeds": [
     {
@@ -60,7 +60,7 @@
     {
       "nombre": "Epoch AI (Google News)",
       "categoria": "seguridad",
-      "items": 28
+      "items": 30
     },
     {
       "nombre": "Alignment Forum",
@@ -95,7 +95,7 @@
     {
       "nombre": "Helen Toner (Google News)",
       "categoria": "seguridad",
-      "items": 6
+      "items": 5
     },
     {
       "nombre": "Miles Brundage (Google News)",
@@ -105,7 +105,7 @@
     {
       "nombre": "GovAI (Google News)",
       "categoria": "seguridad",
-      "items": 11
+      "items": 7
     },
     {
       "nombre": "Apollo Research (Google News)",
@@ -160,7 +160,7 @@
     {
       "nombre": "The New York Times",
       "categoria": "prensa",
-      "items": 28
+      "items": 27
     },
     {
       "nombre": "Financial Times AI",
@@ -206,27 +206,27 @@
   "feedsVacios": [],
   "feedsCaidos": [],
   "ultimas24h": {
-    "enFeeds": 127,
-    "quePasanFiltro": 89,
-    "publicadas": 86
+    "enFeeds": 61,
+    "quePasanFiltro": 40,
+    "publicadas": 35
   },
   "descartes": {
     "sinFecha": 0,
-    "fueraDeVentana": 559,
-    "prensaSinCoincidencia": 160,
-    "duplicadas": 21,
+    "fueraDeVentana": 578,
+    "prensaSinCoincidencia": 157,
+    "duplicadas": 20,
     "duplicadasTrasTraducir": 0
   },
   "traduccion": {
     "modelo": "claude-haiku-4-5-20251001",
     "yaEnEspanol": 25,
-    "deCache": 231,
-    "traducidas": 102,
+    "deCache": 259,
+    "traducidas": 55,
     "fallidas": 0,
-    "llamadas": 3,
+    "llamadas": 2,
     "tokens": {
-      "entrada": 8277,
-      "salida": 8961
+      "entrada": 5125,
+      "salida": 4722
     }
   }
 }
