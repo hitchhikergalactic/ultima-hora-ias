@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-11T01:21:15.404Z",
+  "generado": "2026-12-12T01:19:59.956Z",
   "ventanaDias": 7,
   "feeds": [
     {
@@ -60,7 +60,7 @@
     {
       "nombre": "Epoch AI (Google News)",
       "categoria": "seguridad",
-      "items": 27
+      "items": 28
     },
     {
       "nombre": "Alignment Forum",
@@ -100,7 +100,7 @@
     {
       "nombre": "Miles Brundage (Google News)",
       "categoria": "seguridad",
-      "items": 8
+      "items": 9
     },
     {
       "nombre": "GovAI (Google News)",
@@ -110,7 +110,7 @@
     {
       "nombre": "Apollo Research (Google News)",
       "categoria": "seguridad",
-      "items": 8
+      "items": 9
     },
     {
       "nombre": "AI Security Institute (Google News)",
@@ -160,7 +160,7 @@
     {
       "nombre": "The New York Times",
       "categoria": "prensa",
-      "items": 32
+      "items": 28
     },
     {
       "nombre": "Financial Times AI",
@@ -200,33 +200,33 @@
     {
       "nombre": "BBC Mundo",
       "categoria": "prensa",
-      "items": 33
+      "items": 34
     }
   ],
   "feedsVacios": [],
   "feedsCaidos": [],
   "ultimas24h": {
-    "enFeeds": 133,
-    "quePasanFiltro": 76,
-    "publicadas": 73
+    "enFeeds": 127,
+    "quePasanFiltro": 89,
+    "publicadas": 86
   },
   "descartes": {
     "sinFecha": 0,
-    "fueraDeVentana": 569,
-    "prensaSinCoincidencia": 164,
-    "duplicadas": 22,
+    "fueraDeVentana": 559,
+    "prensaSinCoincidencia": 160,
+    "duplicadas": 21,
     "duplicadasTrasTraducir": 0
   },
   "traduccion": {
     "modelo": "claude-haiku-4-5-20251001",
-    "yaEnEspanol": 22,
+    "yaEnEspanol": 25,
     "deCache": 231,
-    "traducidas": 90,
+    "traducidas": 102,
     "fallidas": 0,
     "llamadas": 3,
     "tokens": {
-      "entrada": 7759,
-      "salida": 7848
+      "entrada": 8277,
+      "salida": 8961
     }
   }
 }
