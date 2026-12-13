@@ -270,7 +270,7 @@
   <header>
     <p class="eyebrow">/ Última hora</p>
     <h1>Noticias de seguridad de la IA</h1>
-    <p class="desc">Todo lo publicado en los últimos 7 días por laboratorios, organizaciones de seguridad y gobernanza, boletines y prensa, traducido al español y ordenado por fecha.</p>
+    <p class="desc">Todo lo publicado en los últimos 7 días por laboratorios, organizaciones de seguridad y gobernanza, boletines y prensa, y un radar de regulación de la IA en los 21 países hispanohablantes, traducido al español y ordenado por fecha.</p>
   </header>
 
   <section id="controles" hidden>
@@ -288,6 +288,10 @@
         <label for="filtro-medio">Medio</label>
         <select id="filtro-medio"></select>
         <label class="agrupar"><input type="checkbox" id="agrupar-medio"> Agrupar por medio</label>
+        <span id="filtro-pais-bloque" hidden>
+          <label for="filtro-pais">País</label>
+          <select id="filtro-pais"></select>
+        </span>
       </div>
     </div>
     <p id="conteo" class="conteo"></p>
@@ -307,13 +311,14 @@
     ['laboratorio', 'Laboratorios'],
     ['seguridad', 'Seguridad y gobernanza'],
     ['boletin', 'Boletines'],
-    ['prensa', 'Prensa']
+    ['prensa', 'Prensa'],
+    ['regulacion', 'Regulación por país']
   ];
-  var etiquetaCategoria = { laboratorio: 'Laboratorio', seguridad: 'Seguridad y gobernanza', boletin: 'Boletín', prensa: 'Prensa' };
+  var etiquetaCategoria = { laboratorio: 'Laboratorio', seguridad: 'Seguridad y gobernanza', boletin: 'Boletín', prensa: 'Prensa', regulacion: 'Regulación' };
 
   var todas = [];
   var informe = null;
-  var estado = { categoria: 'todas', medio: 'todos', agrupar: false, modo: 'reciente', texto: '', fecha: '', semana: false };
+  var estado = { categoria: 'todas', medio: 'todos', pais: 'todos', agrupar: false, modo: 'reciente', texto: '', fecha: '', semana: false };
 
   // --- Histórico: fetch perezoso, cacheado en memoria, para la búsqueda ------------
   var indiceHistorico = null;
@@ -422,6 +427,7 @@
     meta.appendChild(span('', mostrarFechaCompleta ? fechaLarga(n.fecha) : hora(n.fecha)));
     meta.appendChild(span('', etiquetaCategoria[n.categoria] || n.categoria));
     if (n.laboratorio && n.publicador) meta.appendChild(span('', n.laboratorio));
+    if (n.pais) meta.appendChild(span('', n.pais));
     if (n.traducido === false) meta.appendChild(span('', '(sin traducir)'));
     div.appendChild(meta);
 
@@ -443,6 +449,32 @@
 
   function coincideCategoria(n) { return estado.categoria === 'todas' || n.categoria === estado.categoria; }
   function coincideMedio(n) { return estado.medio === 'todos' || n.medio === estado.medio; }
+  // El país solo filtra dentro de la pestaña de regulación.
+  function coincidePais(n) { return estado.categoria !== 'regulacion' || estado.pais === 'todos' || n.pais === estado.pais; }
+
+  function pintarSelectorPais() {
+    var bloque = document.getElementById('filtro-pais-bloque');
+    bloque.hidden = estado.categoria !== 'regulacion';
+    if (bloque.hidden) return;
+    var sel = document.getElementById('filtro-pais');
+    var cuenta = {};
+    todas.filter(function (n) { return n.categoria === 'regulacion' && coincideMedio(n); })
+      .forEach(function (n) { cuenta[n.pais] = (cuenta[n.pais] || 0) + 1; });
+    var paises = Object.keys(cuenta).sort(function (a, b) { return a.localeCompare(b, 'es'); });
+    if (estado.pais !== 'todos' && !cuenta[estado.pais]) estado.pais = 'todos';
+    sel.innerHTML = '';
+    var todos = document.createElement('option');
+    todos.value = 'todos';
+    todos.textContent = 'Todos los países (' + paises.length + ')';
+    sel.appendChild(todos);
+    paises.forEach(function (p) {
+      var o = document.createElement('option');
+      o.value = p;
+      o.textContent = p + ' (' + cuenta[p] + ')';
+      sel.appendChild(o);
+    });
+    sel.value = estado.pais;
+  }
 
   function pintarChips() {
     var cont = document.getElementById('chips');
@@ -517,7 +549,8 @@
     document.getElementById('controles-reciente').hidden = false;
     pintarSelectorMedio();
     pintarChips();
-    var visibles = todas.filter(function (n) { return coincideCategoria(n) && coincideMedio(n); });
+    pintarSelectorPais();
+    var visibles = todas.filter(function (n) { return coincideCategoria(n) && coincideMedio(n) && coincidePais(n); });
     var texto = 'Mostrando ' + visibles.length + ' de ' + todas.length + ' noticias de los últimos 7 días.';
     if (informe && informe.generado) texto += ' Actualizado: ' + fechaLarga(informe.generado) + '.';
     document.getElementById('conteo').textContent = texto;
@@ -634,6 +667,10 @@
 
     document.getElementById('filtro-medio').addEventListener('change', function (e) {
       estado.medio = e.target.value;
+      pintar();
+    });
+    document.getElementById('filtro-pais').addEventListener('change', function (e) {
+      estado.pais = e.target.value;
       pintar();
     });
     document.getElementById('agrupar-medio').addEventListener('change', function (e) {

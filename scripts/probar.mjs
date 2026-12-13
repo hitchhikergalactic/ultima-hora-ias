@@ -1,7 +1,7 @@
 // Pruebas offline del pipeline con datos inventados. No hacen ninguna petición ni
 // llamada a la API: la traducción es simulada.
 //   node scripts/probar.mjs
-import { USER_AGENTS, agenteDeUsuario, claveMes, comprobarFeeds, deduplicar, finalizarPublicacion, fusionarHistorico, normalizarItem, normalizarTitulo, pasaFiltro, prepararPublicacion } from '../pipeline.js';
+import { PAISES, USER_AGENTS, agenteDeUsuario, claveMes, comprobarFeeds, deduplicar, finalizarPublicacion, fusionarHistorico, normalizarItem, normalizarTitulo, pasaFiltro, prepararPublicacion } from '../pipeline.js';
 import { hashUrl, LOTE, traducirNoticias, traductorSimulado } from '../traduccion.js';
 
 const AHORA = new Date('2026-09-20T12:00:00Z').getTime();
@@ -40,6 +40,26 @@ comprobar('Filtro: IA sin palabra de seguridad NO pasa', !prensa('Nuevo móvil c
 comprobar('Filtro: se mira también el resumen', prensa('Noticia sin pistas', 'El informe alerta del riesgo de la inteligencia artificial'));
 comprobar('Filtro: laboratorios, seguridad y boletines pasan SIN palabras clave',
   ['laboratorio', 'seguridad', 'boletin'].every((c) => pasaFiltro(N(c, 'Titular cualquiera sin ninguna palabra clave'))));
+
+// --- Filtro: regulación por país ---------------------------------------------------
+const reg = (pais, titulo) => pasaFiltro({ ...N('regulacion', titulo, { idioma: 'es' }), pais });
+comprobar('Regulación: 21 países configurados', Object.keys(PAISES).length === 21);
+comprobar('Regulación: IA + ley + país pasa', reg('México', 'Presentan iniciativa de Ley General de Inteligencia Artificial en México'));
+comprobar('Regulación: gentilicio cuenta como país', reg('Perú', 'Congresistas peruanos aprueban la regulación de la IA'));
+comprobar('Regulación: otro país en el titular NO pasa', !reg('República Dominicana', 'Microsoft pide al Congreso de EE.UU. limitar los modelos de IA'));
+comprobar('Regulación: país sin IA NO pasa', !reg('Cuba', 'Madres de presos políticos denuncian represión en Cuba'));
+comprobar('Regulación: IA + país sin regulación NO pasa', !reg('Chile', 'Chile estrena un chatbot de IA para turistas'));
+comprobar('Regulación: "seguridad" a secas NO basta', !reg('Colombia', 'Hikvision apuesta por la IA para la seguridad en Colombia'));
+comprobar('Regulación: búsqueda temática no exige país', reg('Regional', 'La gobernanza de la IA en América Latina empieza a ponerse en práctica'));
+comprobar('Regulación: una institución española cuenta como España', reg('España', 'La Asamblea de Madrid aprueba la primera ley de inteligencia artificial'));
+comprobar('Regulación: AESIA cuenta como España', reg('España', 'La AESIA abre su primer expediente sobre inteligencia artificial'));
+{
+  const feed = { name: 'Regulación IA: Chile (Google News)', categoria: 'regulacion', pais: 'Chile', idioma: 'es', googleNews: true };
+  comprobar('Regulación: normalizarItem conserva el país', normalizarItem(feed, { title: 'x - Medio', source: 'Medio', link: 'l', pubDate: 'Sat, 19 Sep 2026 10:00:00 GMT' }).pais === 'Chile');
+  const r = { ...N('regulacion', 'Mismo titular de IA', { url: 'https://a.com/r' }), pais: 'Chile' };
+  const p = N('prensa', 'Mismo titular de IA', { url: 'https://b.com/p' });
+  comprobar('Regulación: ante un duplicado con prensa se conserva la de regulación (y su país)', deduplicar([p, r])[0].pais === 'Chile');
+}
 
 // --- Duplicados exactos ----------------------------------------------------------
 {

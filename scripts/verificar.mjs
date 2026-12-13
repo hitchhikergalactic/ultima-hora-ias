@@ -3,6 +3,7 @@
 //   node scripts/verificar.mjs               todas las comprobaciones
 //   node scripts/verificar.mjs --contenido   la publicación es coherente y está fresca
 //   node scripts/verificar.mjs --feeds       ningún feed devolvió 0 ítems ni se cayó
+//                                            (los opcionales solo avisan)
 //   node scripts/verificar.mjs --traduccion  no quedó nada sin traducir
 //
 // Imprime las tablas de noticias por categoría, por medio y por laboratorio y el
@@ -60,8 +61,13 @@ if (quiere('--feeds')) {
   const total = informe.feeds.reduce((suma, f) => suma + f.items, 0);
   console.log(`  ${'TOTAL'.padEnd(Math.max(...informe.feeds.map((f) => f.nombre.length)))}  ${String(total).padStart(3)} ítems de ${informe.feeds.length} feeds`);
 
-  for (const f of informe.feeds.filter((x) => x.items === 0)) errores.push(`Feed sin ítems: "${f.nombre}"${f.error ? ` (${f.error})` : ''}`);
-  for (const nombre of informe.feedsCaidos ?? []) errores.push(`Feed caído: "${nombre}" devolvió ítems ayer y hoy devuelve 0`);
+  // Los feeds opcionales (búsquedas de regulación por país) pueden quedarse a 0 una
+  // semana sin noticias: solo avisan. Si falla Google News entero, lo detectan las
+  // búsquedas de laboratorios, que no son opcionales.
+  const opcionales = new Set(feeds.filter((x) => x.opcional).map((x) => x.name));
+  const anotar = (nombre, mensaje) => (opcionales.has(nombre) ? avisos : errores).push(mensaje);
+  for (const f of informe.feeds.filter((x) => x.items === 0)) anotar(f.nombre, `Feed sin ítems: "${f.nombre}"${f.error ? ` (${f.error})` : ''}`);
+  for (const nombre of informe.feedsCaidos ?? []) anotar(nombre, `Feed caído: "${nombre}" devolvió ítems ayer y hoy devuelve 0`);
   const enInforme = new Set(informe.feeds.map((f) => f.nombre));
   for (const f of feeds.filter((x) => !enInforme.has(x.name))) errores.push(`Feed configurado que no aparece en el informe: "${f.name}"`);
 }
@@ -74,6 +80,7 @@ if (quiere('--contenido')) {
   tabla('Noticias por medio', contar(noticias, (n) => n.medio), ['medio', 'noticias']);
   const laboratorios = contar(noticias.filter((n) => n.laboratorio), (n) => n.laboratorio);
   tabla('Noticias por laboratorio', laboratorios, ['laboratorio', 'noticias']);
+  tabla('Regulación: noticias por país', contar(noticias.filter((n) => n.categoria === 'regulacion'), (n) => n.pais ?? '(sin país)'), ['país', 'noticias']);
 
   // Coherencia de la publicación.
   if (noticias.length === 0) errores.push('No hay ninguna noticia publicada');
@@ -81,6 +88,7 @@ if (quiere('--contenido')) {
     for (const campo of ['medio', 'categoria', 'titulo', 'enlace', 'fecha']) {
       if (!n[campo]) errores.push(`Falta "${campo}" en una noticia: "${(n.titulo ?? '?').slice(0, 50)}"`);
     }
+    if (n.categoria === 'regulacion' && !n.pais) errores.push(`Noticia de regulación sin país: "${n.titulo.slice(0, 50)}"`);
     if (!(n.categoria in CATEGORIAS)) errores.push(`Categoría desconocida "${n.categoria}" en "${n.titulo.slice(0, 50)}"`);
     if (new Date(n.fecha).getTime() < desde) errores.push(`Fuera de la ventana de ${informe.ventanaDias} días: "${n.titulo.slice(0, 50)}" (${n.fecha.slice(0, 10)})`);
   }

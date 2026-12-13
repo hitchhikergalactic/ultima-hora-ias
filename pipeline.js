@@ -3,6 +3,8 @@
 // Diseño: NINGÚN modelo decide qué se publica.
 //   - Laboratorios, seguridad y gobernanza y boletines pasan SIN filtro.
 //   - La prensa pasa por una lista de palabras clave (abajo).
+//   - Regulación por país pasa por palabras clave de IA + regulación/seguridad y,
+//     en las búsquedas de un país, el país tiene que aparecer en el titular.
 //   - Solo se descartan duplicados exactos (misma URL o mismo título normalizado).
 //   - Se publica todo lo recibido de los últimos 7 días, por fecha descendente.
 
@@ -14,6 +16,7 @@ export const CATEGORIAS = {
   seguridad: 'Seguridad y gobernanza',
   boletin: 'Boletines',
   prensa: 'Prensa',
+  regulacion: 'Regulación por país',
 };
 
 const DIA_MS = 24 * 60 * 60 * 1000;
@@ -53,6 +56,7 @@ export function normalizarItem(feed, item) {
     fuente: feed.name,
     medio: publicador || feed.name,
     categoria: feed.categoria,
+    ...(feed.pais ? { pais: feed.pais } : {}),
     ...(feed.laboratorio ? { laboratorio: feed.laboratorio } : {}),
     idioma: feed.idioma,
     titulo,
@@ -106,7 +110,64 @@ export function pasaFiltroPrensa(noticia) {
   return LABORATORIOS_Y_MODELOS.test(texto) || (CONTEXTO_IA.test(texto) && SEGURIDAD.test(texto));
 }
 
-export const pasaFiltro = (noticia) => noticia.categoria !== 'prensa' || pasaFiltroPrensa(noticia);
+// ---------------------------------------------------------------------------
+// Regulación por país (21 países hispanohablantes)
+// ---------------------------------------------------------------------------
+
+// Cómo se nombra cada país en un titular: nombre y gentilicio. Solo nombres
+// estables e instituciones (nada de presidentes ni ministros, que cambian). Es la única lista de
+// países: feeds.js crea una búsqueda de Google News por cada clave.
+export const PAISES = {
+  // Los titulares españoles rara vez dicen "España": nombran la institución.
+  'España': ['españ\\p{L}*', 'AESIA', 'Congreso de los Diputados', 'Moncloa', 'BOE', 'Comunidad de Madrid',
+    'Asamblea de Madrid', 'Generalitat', 'Xunta', 'Junta de Andaluc[ií]a', 'Gobierno Vasco'],
+  'México': ['m[eé]xic\\p{L}*'],
+  'Guatemala': ['guatemal\\p{L}*'],
+  'Honduras': ['hondur\\p{L}*'],
+  'El Salvador': ['El Salvador', 'salvadoreñ\\p{L}*'],
+  'Nicaragua': ['nicarag\\p{L}*'],
+  'Costa Rica': ['Costa Rica', 'costarricens\\p{L}*'],
+  'Panamá': ['panam\\p{L}*'],
+  'Cuba': ['cuba\\p{L}*'],
+  'República Dominicana': ['Rep[uú]blica Dominicana', 'dominican\\p{L}*'],
+  'Puerto Rico': ['Puerto Rico', 'puertorrique\\p{L}*', 'boricua\\p{L}*'],
+  'Colombia': ['colombi\\p{L}*'],
+  'Venezuela': ['venezuel\\p{L}*', 'venezolan\\p{L}*'],
+  'Ecuador': ['ecuador', 'ecuatorian\\p{L}*'],
+  'Perú': ['per[uú]', 'peruan\\p{L}*'],
+  'Bolivia': ['bolivi\\p{L}*'],
+  'Chile': ['Chile', 'chilen\\p{L}*'],
+  'Argentina': ['argentin\\p{L}*'],
+  'Uruguay': ['urugua\\p{L}*'],
+  'Paraguay': ['paragua\\p{L}*'],
+  'Guinea Ecuatorial': ['Guinea Ecuatorial', 'ecuatoguinean\\p{L}*'],
+};
+const NOMBRA_PAIS = Object.fromEntries(Object.entries(PAISES).map(([pais, nombres]) => [pais, palabras(nombres)]));
+
+// Leyes, tramitación, instituciones de supervisión y seguridad de la IA. Sin
+// "seguridad" a secas: en estas búsquedas traía cámaras de vigilancia y ciberseguridad.
+const REGULACION = palabras([
+  'ley', 'leyes', 'legisl\\p{L}*', 'regul\\p{L}*', 'decretos?', 'normas?', 'normativ\\p{L}*',
+  'iniciativas?', 'congres\\p{L}*', 'senad\\p{L}*', 'parlament\\p{L}*', 'asambleas?', 'diputad\\p{L}*',
+  'gobernanza', 'estrategia nacional', 'pol[ií]tica nacional', 'agencias?', 'institutos?', 'supervisi\\p{L}*',
+  'AESIA', 'AISI', 'seguridad de la (?:IA|inteligencia artificial)', 'AI safety', 'riesgos?', '[ée]tica',
+  'prohib\\p{L}*', 'sanci[oó]n\\p{L}*', 'multas?', 'moratori\\p{L}*',
+]);
+
+// IA + regulación/seguridad y, si la búsqueda es de un país, el país nombrado.
+// Las búsquedas temáticas (pais sin entrada en PAISES) no exigen país.
+export function pasaFiltroRegulacion(noticia) {
+  const texto = `${noticia.titulo} ${noticia.resumen ?? ''}`;
+  if (!CONTEXTO_IA.test(texto) || !REGULACION.test(texto)) return false;
+  const nombra = NOMBRA_PAIS[noticia.pais];
+  return !nombra || nombra.test(texto);
+}
+
+export function pasaFiltro(noticia) {
+  if (noticia.categoria === 'prensa') return pasaFiltroPrensa(noticia);
+  if (noticia.categoria === 'regulacion') return pasaFiltroRegulacion(noticia);
+  return true;
+}
 
 // ---------------------------------------------------------------------------
 // Duplicados exactos
@@ -133,7 +194,9 @@ export function normalizarUrl(url) {
   }
 }
 
-const ORDEN_CATEGORIA = { laboratorio: 0, seguridad: 1, boletin: 2, prensa: 3 };
+// Regulación va antes que prensa: así una noticia que llega por ambas vías
+// conserva el país.
+const ORDEN_CATEGORIA = { laboratorio: 0, seguridad: 1, boletin: 2, regulacion: 3, prensa: 4 };
 
 // Solo duplicados exactos (misma URL o mismo título normalizado). Ante un
 // duplicado se conserva la fuente más original: categoría primero y, dentro de
@@ -168,7 +231,7 @@ export const ordenarPorFecha = (noticias) => [...noticias].sort((a, b) => ms(b.f
 export function prepararPublicacion(recibidas, { ahora = Date.now(), dias = VENTANA_DIAS } = {}) {
   const desde = ahora - dias * DIA_MS;
   const hace24h = ahora - DIA_MS;
-  const descartes = { sinFecha: 0, fueraDeVentana: 0, prensaSinCoincidencia: 0, duplicadas: 0 };
+  const descartes = { sinFecha: 0, fueraDeVentana: 0, prensaSinCoincidencia: 0, regulacionSinCoincidencia: 0, duplicadas: 0 };
   const enUltimas24h = (n) => ms(n.fecha) >= hace24h && ms(n.fecha) <= ahora + DIA_MS;
   const conteo24h = { enFeeds: 0, quePasanFiltro: 0, publicadas: 0 };
 
@@ -183,7 +246,9 @@ export function prepararPublicacion(recibidas, { ahora = Date.now(), dias = VENT
   descartes.fueraDeVentana = conFecha.length - enVentana.length;
 
   const filtradas = enVentana.filter(pasaFiltro);
-  descartes.prensaSinCoincidencia = enVentana.length - filtradas.length;
+  const rechazadas = enVentana.filter((n) => !pasaFiltro(n));
+  descartes.prensaSinCoincidencia = rechazadas.filter((n) => n.categoria === 'prensa').length;
+  descartes.regulacionSinCoincidencia = rechazadas.filter((n) => n.categoria === 'regulacion').length;
   conteo24h.quePasanFiltro = filtradas.filter(enUltimas24h).length;
 
   const unicas = deduplicar(filtradas);

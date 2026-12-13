@@ -1,3 +1,5 @@
+import { PAISES } from './pipeline.js';
+
 // Única configuración de fuentes. Cada una lleva nombre, url y categoría.
 //
 // Categorías:
@@ -5,8 +7,13 @@
 //                ellos. Pasan SIN filtro.
 //   seguridad    Organizaciones de seguridad y gobernanza de la IA. Pasan SIN filtro.
 //   boletin      Boletines y Substacks de seguridad de la IA. Pasan SIN filtro.
-//   prensa       Prensa generalista. Es la única que pasa por la lista de palabras
-//                clave (ver pipeline.js).
+//   prensa       Prensa generalista. Pasa por la lista de palabras clave (ver
+//                pipeline.js).
+//   regulacion   Búsquedas de Google News en español: una por cada uno de los 21
+//                países hispanohablantes (PAISES en pipeline.js) y tres temáticas.
+//                Pasan por su propio filtro: IA + regulación/seguridad y, en las de
+//                país, el país nombrado en el titular. Es un radar para revisar a
+//                mano, no una clasificación.
 //
 // Otros campos:
 //   idioma:       'es' | 'en'. Solo se traduce lo que no está en español.
@@ -16,6 +23,10 @@
 //                 medio al final ("... - Reuters"): ese medio es el que se muestra
 //                 ("vía"), no el laboratorio.
 //   userAgent:    algunos sitios rechazan el user agent por defecto de rss-parser.
+//   pais:         país de una búsqueda de regulación ('Regional' o 'Internacional'
+//                 en las temáticas).
+//   opcional:     el feed puede devolver 0 ítems sin que la verificación falle
+//                 (los países pequeños tienen semanas sin ninguna noticia).
 //
 // Comprobado con peticiones reales: Anthropic, Meta AI, xAI, Moonshot y DeepSeek no
 // tienen RSS oficial de noticias (404, feeds vacíos o desactualizados), y tampoco
@@ -27,6 +38,18 @@
 const googleNews = (consulta) =>
   `https://news.google.com/rss/search?q=${encodeURIComponent(`${consulta} when:14d`)}&hl=en-US&gl=US&ceid=US:en`;
 const SEGURIDAD = '(safety OR alignment OR risk OR regulation OR security)';
+
+// Búsqueda de Google News en español latinoamericano (14 días, igual que arriba).
+// Para España se usa la edición de España: la latinoamericana devuelve sobre todo
+// noticias de EE. UU. que solo mencionan España.
+const googleNewsEs = (consulta, edicion = 'latam') => {
+  const params = edicion === 'es' ? 'hl=es&gl=ES&ceid=ES:es' : 'hl=es-419&gl=US&ceid=US:es-419';
+  return `https://news.google.com/rss/search?q=${encodeURIComponent(`${consulta} when:14d`)}&${params}`;
+};
+const TEMA_REGULACION =
+  '"inteligencia artificial" (ley OR "proyecto de ley" OR regulación OR decreto OR "seguridad de la IA" OR "instituto de seguridad" OR "riesgos de la IA")';
+const regulacion = (name, pais, consulta, edicion = pais === 'España' ? 'es' : 'latam') =>
+  ({ name, categoria: 'regulacion', pais, idioma: 'es', googleNews: true, opcional: true, url: googleNewsEs(consulta, edicion) });
 
 export const feeds = [
   // --- Laboratorios: feeds oficiales ---
@@ -83,4 +106,16 @@ export const feeds = [
   { name: 'Euronews Next', categoria: 'prensa', idioma: 'es', url: 'https://es.euronews.com/rss?level=vertical&name=next' },
   { name: 'Xataka IA', categoria: 'prensa', idioma: 'es', url: 'https://www.xataka.com/tag/inteligencia-artificial/rss2.xml' },
   { name: 'BBC Mundo', categoria: 'prensa', idioma: 'es', url: 'https://feeds.bbci.co.uk/mundo/rss.xml' },
+
+  // --- Regulación por país ---
+  // Medido en diciembre de 2026 (7 días, tras el filtro): México, Chile, España y
+  // Colombia traen noticias útiles cada semana; Panamá, Bolivia y Uruguay alguna;
+  // el resto casi nada y Guinea Ecuatorial ninguna. Para esos países hacen falta
+  // fuentes primarias (congresos, boletines oficiales), que aún no están aquí.
+  ...Object.keys(PAISES).map((pais) => regulacion(`Regulación IA: ${pais} (Google News)`, pais, `"${pais}" ${TEMA_REGULACION}`)),
+  regulacion('Regulación IA: AESIA (Google News)', 'España', '(AESIA OR "Agencia Española de Supervisión de la Inteligencia Artificial")'),
+  regulacion('Regulación IA: institutos de seguridad (Google News)', 'Internacional',
+    '("instituto de seguridad de la IA" OR "instituto de seguridad de la inteligencia artificial" OR "AI Safety Institute" OR "AI Security Institute")'),
+  regulacion('Regulación IA: América Latina (Google News)', 'Regional',
+    '("seguridad de la IA" OR "seguridad de la inteligencia artificial" OR "riesgos de la IA" OR "gobernanza de la IA" OR "regulación de la IA") ("América Latina" OR Latinoamérica OR Iberoamérica OR CEPAL OR CELAC)'),
 ];
