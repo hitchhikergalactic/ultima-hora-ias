@@ -225,7 +225,7 @@ async function main() {
   const { noticias, descartes, conteo24h } = prepararPublicacion(recibidas, { ahora });
   console.log(
     `Recibidas ${recibidas.length} -> publicables ${noticias.length} (descartadas: ${descartes.fueraDeVentana} fuera de los ${VENTANA_DIAS} días, ` +
-      `${descartes.prensaSinCoincidencia} de prensa sin palabras clave, ${descartes.duplicadas} duplicadas, ${descartes.sinFecha} sin fecha).`,
+      `${descartes.prensaSinCoincidencia} de prensa y ${descartes.regulacionSinCoincidencia} de regulación sin palabras clave, ${descartes.duplicadas} duplicadas, ${descartes.sinFecha} sin fecha).`,
   );
   if (noticias.length === 0) throw new Error('No hay ninguna noticia publicable; no se guarda nada para no vaciar la web.');
 
