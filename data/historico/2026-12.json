@@ -1,5 +1,633 @@
 [
   {
+    "fuente": "AI Security Institute (Google News)",
+    "medio": "Mathrubhumi English",
+    "categoria": "seguridad",
+    "idioma": "en",
+    "titulo": "Marco regulatorio de IA en India: MeitY comienza la consulta",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR1JjUDNUOTNacGdOQWU3UjJjY0pqdkZhcEMxS3hfb29rVFUtYXVUXzNieG9oSW85MHI1NTNrU2dkcHRZX2EwNy05eGRNdmtST0xCUTlvNnJ4dEpsWjYxZ0pCR2UwM0lsWjlXdW9TX083UG95a2dhSWpSeFVRNDdPU2l2cV9zRFp2a3I2amVubkZJekVLSmZMdmpvMU9VYm9LUWFhT0lBSXY5MjQ0VUHSAbMBQVVfeXFMT1hyWEQySGNxbzVsUkNSaTh6azBSY3JDQUVfWTluYlZCbWYtbXE3NE54OFZaSnFMbEtxdlo0S0wtV0dpSTV6dTdvcWtHZ2RyZncyVkNkaTU2UkVmWU1ramNNNVQ0OXZlVDVYS0pBRUZ4cGo0bUxUU1BOc0xvS2hmRHo3TFJ6MUVmOE1lUm9sNTRnSVJwOE5FZEVBY3p1d2U2c2I0aTdnaDlpUmc1X2FVVTZaVDg?oc=5",
+    "fecha": "2026-12-25T15:26:34.000Z",
+    "publicador": "Mathrubhumi English"
+  },
+  {
+    "fuente": "LessWrong",
+    "medio": "LessWrong",
+    "categoria": "seguridad",
+    "idioma": "en",
+    "titulo": "METR en Anthropic: El Informe de Control",
+    "resumen": "Anthropic permitió que METR colocara evaluadores integrados en Anthropic durante más de dos meses, del 28 de septiembre al 11 de diciembre. Regresaron con dos informes. Ajeya Cotra de METR lo llama 'el trato real'. Tuvieron acceso casi a nivel de empleado, e invirtieron computación que a precios de API habría costado aproximadamente 100 millones de dólares. Muy poco fue redactado. Como dice Neel Nanda, Anthropic ha recuperado el liderazgo en transparencia y acceso. Esperemos que OpenAI corresponda. ¿Si este trabajo te entusiasma? METR está contratando, y necesita escalar para ayudar a los laboratorios de IA a cumplir con los posibles requisitos de la AB1 de California. El informe de control de METR",
+    "enlace": "https://www.lesswrong.com/posts/CrBckAq384ziJ87CH/metr-at-anthropic-the-control-report",
+    "fecha": "2026-12-25T13:00:59.000Z"
+  },
+  {
+    "fuente": "DeepSeek (Google News)",
+    "medio": "OrcaRouter",
+    "categoria": "laboratorio",
+    "laboratorio": "DeepSeek",
+    "idioma": "en",
+    "titulo": "Ling-3.3-flash vs DeepSeek V4.1 Flash: 41 vs 40 en AA",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUcmtUVW5Vc3lQa0p6VHlLN2lya0hYNEdJUzcwM2xFdDFZT0lhYUoxRFhETWZyYi01VHF0bGNiV2RPOHV6NWpEMTBvRkVha2NRd0pnc1czX2hXSTE1X0dsQ0NZZEhPZVNacHlqNThoanluc2JveUNN?oc=5",
+    "fecha": "2026-12-25T12:59:48.000Z",
+    "publicador": "OrcaRouter"
+  },
+  {
+    "fuente": "LessWrong",
+    "medio": "LessWrong",
+    "categoria": "seguridad",
+    "idioma": "en",
+    "titulo": "¿Ya está limpia la detección de desbordamiento de búfer en Qwen3-32B?",
+    "resumen": "Siguiendo el debate 'ya está limpio', quería verificar cómo se representan los conceptos de seguridad de código en los modelos. ¿Hay una neurona para cada clase de vulnerabilidad que se activa cada vez que el modelo ve un error? ¿Está el concepto disperso en miles de neuronas? ¿Y deberíamos siquiera importarnos? A medida que la investigación de seguridad depende cada vez más de la IA, es importante comprender la mecánica del análisis de seguridad que realizan los modelos. Elegí centrarme en lo que es quizás la vulnerabilidad más clásica, el desbordamiento de búfer - memoria copiada en un búfer que es demasiado pequeño. Armado con pesos de Qwen3-32B, un A100 facturado por segundo, pair",
+    "enlace": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+    "fecha": "2026-12-25T12:50:16.000Z"
+  },
+  {
+    "fuente": "The New York Times",
+    "medio": "The New York Times",
+    "categoria": "prensa",
+    "idioma": "en",
+    "titulo": "Guía de elenco de la película 'Artificial': Quién interpreta a Sam Altman y más",
+    "resumen": "La nueva película de Luca Guadagnino sobre el ascenso de OpenAI, con Andrew Garfield como Sam Altman, está llena de pesos pesados del mundo tecnológico.",
+    "enlace": "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
+    "fecha": "2026-12-25T11:58:54.000Z"
+  },
+  {
+    "fuente": "Epoch AI (Google News)",
+    "medio": "MLQ.ai",
+    "categoria": "seguridad",
+    "idioma": "en",
+    "titulo": "Epoch AI se niega a verificar el análisis de Artificial del análisis comparativo GDPval-AA v2.1 después de que el creador rechace los datos de auditoría",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQazJCZEFGRXgwLXFZVXdla1EwQnpDQ00wRGtrUW5LWjNET3BRd0N5dEFEc2tQNlNXdjZpei1rTkowSUVQcU5IMW5pUXFocE1zb3BTdXJDVmM5dEJLRl90aXltR0p5WGNSeTF4bXdBV3JLOC12X0doNU1yVjd5TzQ3NV9ES0JfZHdXSUZBeGlUSWJncVE2RVY2MUNTQlZJNHQ1QVJLT19QWG90TE1wRWt2VE1xOUNFeVBPM3VIZlg5RllQY25O?oc=5",
+    "fecha": "2026-12-25T11:24:33.000Z",
+    "publicador": "MLQ.ai"
+  },
+  {
+    "fuente": "Meta AI (Google News)",
+    "medio": "Business Insider Africa",
+    "categoria": "laboratorio",
+    "laboratorio": "Meta",
+    "idioma": "en",
+    "titulo": "Meta gasta 'algo más de 100 millones de dólares' al año para licenciar contenido de noticias para IA, según documento judicial",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQlg0ZjRKcVNHS0l0Y0NkczY2eVhZZG83MGNtZTU1Wk4wbnhLYV93Rk1tQ0ZIMDRMT3IwZUo1NzlHN3RFZGl1SmhLNUZHVURKaUtySGE2NFBHQm1MUWhjUS1oT2tBYVh3U1RvQVNWcTdWS3dKZk0zaTVIZjF2d3VTaEp0b01WY3h0dmxLNzQ1VnFEVjdqZ1hmWHVtTThic05lMGxiWUVjQnFWV1gteWRLVDVvZ18tMTdzMVpURnFOMDdYd1Q1MFdtSWFmRDk?oc=5",
+    "fecha": "2026-12-25T11:23:20.000Z",
+    "publicador": "Business Insider Africa"
+  },
+  {
+    "fuente": "Epoch AI (Google News)",
+    "medio": "Dealroom",
+    "categoria": "seguridad",
+    "idioma": "en",
+    "titulo": "Rubin generó el 31% del cómputo de IA de Nvidia en su trimestre de debut, estima Epoch",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVjdVd09RSHFyRll2N3loamtFbXVBTmVDQWtHR0pkLThINC1kbEpnOTFyWDdLbjY2VXQ3RU1tM1Y2Q3RJQjJrSFdQRmk2UmJYeXlRY3dwODc0UHVOdHFBOHdvV0dEcXp1X09xeERyVnd3MWJ1aXliS0JwUFV3elpxNEFsdFBQdHNHem9EMDJsU2dGcm1ibWU2SlE1WTF1U1ZpUFZjOGRVbw?oc=5",
+    "fecha": "2026-12-25T11:13:17.000Z",
+    "publicador": "Dealroom"
+  },
+  {
+    "fuente": "Financial Times AI",
+    "medio": "Financial Times AI",
+    "categoria": "prensa",
+    "idioma": "en",
+    "titulo": "Amazon abre la puerta a asistentes de compra con IA a pesar de la amenaza a los ingresos por publicidad",
+    "resumen": "El gigante del comercio electrónico se está asociando con el agente de IA Instinct para recomendar productos de Amazon, y está discutiendo vínculos con Meta y OpenAI",
+    "enlace": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
+    "fecha": "2026-12-25T11:00:08.000Z"
+  },
+  {
+    "fuente": "Epoch AI (Google News)",
+    "medio": "CEO Economy",
+    "categoria": "seguridad",
+    "idioma": "en",
+    "titulo": "Meta's Muse Glimmer 1.5 pone la IA de frontera del año pasado en un portátil",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQ3BvRTZnSXhoNmlSLVNkRS1FS3IxeUFBVS03d3JsZWtVSS1nMzNlUlpWYlpab1RwNjNGQUVmWk04YmdqamRXOUFBLTVYY0JaTXFDQnd0cUtORy1sSEk4eUJOSmtqZjJvSmgxS2RwQW1yUGZuWEVqbmdadHJRbTY3aTM2UGF1YXFfUThwNEhnVkExdw?oc=5",
+    "fecha": "2026-12-25T11:00:00.000Z",
+    "publicador": "CEO Economy"
+  },
+  {
+    "fuente": "AI Security Institute (Google News)",
+    "medio": "Free Press Kashmir",
+    "categoria": "seguridad",
+    "idioma": "en",
+    "titulo": "MeitY propone instituto de seguridad en IA, busca comentarios sobre regulación",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWnZBSVJVYlZweTRBbGl0OWZlbE1GSXp2QkZkVmphSmswd2FRSmdiN0xYN09JNXl1WDRneURyVkdMa2NyaEtsMzh2aGNraENub3FQTFg0Z0FaR2luZE1xVGliWDJ4ZFhGa3RfYzQyTThaUldwY3RHWEtwdDRrcjFGbVFjc1gydjdQclZ5S3FtSXNNdmltdWg4UWF6aVBUdTVkNUZOc2pyQWzSAa4BQVVfeXFMTkc2ajM3TFI4OElkR3FsbHk4X2t3WTlIaWI4RElON1doaldIbi1zdkhZSHBHa21WUnd0NmJCaTJ3ay1Pc19TVXRMTTdyOFdiR0Q2aERRWE9EdVdrdVNZakc2Y3VkR0N4WENGcHZPaXdsTU1WelJZV0VhNUJwTkFoMzVfaTRyN1lfTy1uSGtialFtSTdDUWVWS3Nwb2Y4TVdVcjBZbml6cVZPaTRmd05B?oc=5",
+    "fecha": "2026-12-25T10:54:49.000Z",
+    "publicador": "Free Press Kashmir"
+  },
+  {
+    "fuente": "Apollo Research (Google News)",
+    "medio": "FlipItMoney",
+    "categoria": "seguridad",
+    "idioma": "en",
+    "titulo": "Los empleos en seguridad de IA pagan hasta 688 000 dólares, pero la demanda sigue superando con creces la oferta",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeFFVcTNmaGNMMkpDTGg4bkVsQnU5bngzV2J5eVVKWi1IVTF1QVRseTlIX29BaDFCS3NYdUxCcEwzX3A4V0lXeTRoYTA5ZVcwdGVMOUZQMDY4SG51ZmdrUS0xcXZsVkdKYlJKVkdtV3gwYlRtWUNkNkRsNmtZSU82SXF0VjFYNHY5THZJaVFZblJ6RjhocFpv?oc=5",
+    "fecha": "2026-12-25T10:53:18.000Z",
+    "publicador": "FlipItMoney"
+  },
+  {
+    "fuente": "Meta AI (Google News)",
+    "medio": "OECD AI Policy Observatory",
+    "categoria": "laboratorio",
+    "laboratorio": "Meta",
+    "idioma": "en",
+    "titulo": "Meta acusada de utilizar contenido de editoriales para entrenar IA, desviando tráfico y ventas",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1GWFFoTGt1VXN2clc1UHEweS1vRlBxQW9qTFhfT1d0NEVWMEVBQ2kzdDRfQ0dRTVl6a2I2S1pVeXgxYzQxSlBiaFNaUlprYUN3V2ZsMVl1OA?oc=5",
+    "fecha": "2026-12-25T10:42:20.000Z",
+    "publicador": "OECD AI Policy Observatory"
+  },
+  {
+    "fuente": "DeepSeek (Google News)",
+    "medio": "shattered.io",
+    "categoria": "laboratorio",
+    "laboratorio": "DeepSeek",
+    "idioma": "en",
+    "titulo": "Ciberataques con IA de código abierto chino: 19 objetivos, 10 impactados",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSjNqVkpYaDBrVmdiUDQ4a0xjX0lEX25pb21lMVJZZHRjV2NIU1lXUXFLTktoMWRlUG5URGU1ZXlRZlNNMFExYnZyZE1RTUVHQjFFWEExVXAxTDk0X1J2NTItMVJ2d2U2b1FiN3pjTzZTaVIzNWJSNlc4Nl8yckQ0SkJBRVVFOTBiaUlhdjBHNjdCVDY2LUNlUTlEMk8wM3l1cDV1bWZsMFg?oc=5",
+    "fecha": "2026-12-25T10:41:24.000Z",
+    "publicador": "shattered.io"
+  },
+  {
+    "fuente": "Regulación IA: América Latina (Google News)",
+    "medio": "El Debate",
+    "categoria": "regulacion",
+    "pais": "Regional",
+    "idioma": "es",
+    "titulo": "El jefe de OpenAI reclama una agencia federal para vigilar la seguridad de la inteligencia artificial",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQUEwZm1kVmJiUjNoX1hxMVY1MDZWdW5OaVFEMU9uSzJNbzhWZDk1UFV1Nzg5VXBodk5YYTBPaXNVZnUwZWpVdWZ0VGFnZVo2bXZHd0txX1V6Q3lNT0dETDBlV3d0WFNVMnlLeG52WEYxcFBZNlRmQ2VnQ0FtWUx0Ny04bk1veFVYcFh4YUZBdy01VVdsclJ3elFDQ1RvOVR6R2tvQUNmbW5WRDNmcmY3d1BEYi0zMEFEZlJVSHdxN3V4dGMwaTlSQ3V4S2zSAdIBQVVfeXFMT1pfaXE0ZFZWQkRvSnlyVmp4cGdyaTJfWTRSVkxNMkRiRmZKZ1VqMnNrYUt2ZWF3OHlIcTZRdGxYazN5ZUlNZ1JreElxNlhvbnpwUHNjSDhFVGNITWlYWnJ3UW1hWldCUkg2eXI2UUM4b1llZ3dic0V4aHE2U0tyblNDRERUSXR6N29KTTEwMnJ1ZzhVZ3RfXy02am1ZYm9YUHRmZzBzcmdhTHdaTW5Kb0kyYkFvTlB0QnFQWTR3NDRUV21KRlo5bVdIVEpzcWRwaHVn?oc=5",
+    "fecha": "2026-12-25T10:21:45.000Z",
+    "publicador": "El Debate"
+  },
+  {
+    "fuente": "Anthropic (Google News)",
+    "medio": "Business Insider",
+    "categoria": "laboratorio",
+    "laboratorio": "Anthropic",
+    "idioma": "en",
+    "titulo": "Los grupos de seguridad en IA enfrentan una crisis de contratación incluso con salarios de 687 000 dólares e un aumento de solicitudes",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORUJ0NEo1anZWMVpfZnNhTERrSy1aNWFOdzRmSjdBUlJpWWZaU1oydGFoR2RhVjdtQ1Y1SDJLbUhqbjl4bWNrUTF3X2c5OWF1djFMTHFHT0NRMU9GV2FBLWJ1c25HWVBNcW5lZXdjUTdJcnhXdXZGRmo3clNQTFdzektsU0ZCcHdYeTZDemthcXNiM3dtdFJBaXBn?oc=5",
+    "fecha": "2026-12-25T10:00:00.000Z",
+    "publicador": "Business Insider"
+  },
+  {
+    "fuente": "LessWrong",
+    "medio": "LessWrong",
+    "categoria": "seguridad",
+    "idioma": "en",
+    "titulo": "Buena suerte probando que un modelo de frontera ha visto una evaluación",
+    "resumen": "Los últimos meses en NASK AI Safety Group estuvimos trabajando en un método eficiente de auditoría de contaminación de datos para modelos de los que solo tenemos acceso a nivel de caja negra (es decir, detectar si un modelo de caja negra fue entrenado en algún conjunto de datos específico). Nuestro método funciona sorprendentemente bien en modelos de peso abierto, así que naturalmente intentamos ejecutarlo en LLMs de frontera (a los que realmente solo tenemos acceso de caja negra), donde fallamos miserablemente - mientras confiamos en indicar al modelo para que adivine el siguiente token del texto proporcionado (es decir, queremos que el modelo funcione como un modelo \"base\"), los LLMs de frontera parecen resistirse.",
+    "enlace": "https://www.lesswrong.com/posts/8qKC3JrkPXSN8cemz/good-luck-proving-a-frontier-model-has-seen-an-eval",
+    "fecha": "2026-12-25T09:59:02.000Z"
+  },
+  {
+    "fuente": "Epoch AI (Google News)",
+    "medio": "Pasquale Pillitteri",
+    "categoria": "seguridad",
+    "idioma": "en",
+    "titulo": "La IA de frontera llega a una MacBook 11 meses después, Epoch AI encuentra",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOWdIQ29iRWhPLWw1LWpnMWE3dDRyTVlNV2JRZmVIVW9hOG5aN1ZKUXFlUGNiV2lxbDY3ZXo4MzdwUm5DR0huVWdLRmgyZWxndWFIVUViS3JZVjhwRHFRUHdKMTRMNllxSjEzZFpTbV9IalJsUU9pdjRlTlo4WTQ5R0xRZnowNFB3TDVkQ1BTRm5QcEt2WkE?oc=5",
+    "fecha": "2026-12-25T09:31:18.000Z",
+    "publicador": "Pasquale Pillitteri"
+  },
+  {
+    "fuente": "DeepSeek (Google News)",
+    "medio": "OrcaRouter",
+    "categoria": "laboratorio",
+    "laboratorio": "DeepSeek",
+    "idioma": "en",
+    "titulo": "Gemini Helium vs DeepSeek V4.1 Pro: Un lado faltante",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95cXl0M3hZcmwxTzNCZWtQWFN2b2ZLMTE2MllGM2l2SlF1Wmx6VVRXMXJON1lWekYxTWI2U01TakEyTDFibWMyOG5qdHhXYnZsVERKQ0d0SFExcGFRYjNJZmRVZWlGSS1tWnAzX0Z6d3U3djg?oc=5",
+    "fecha": "2026-12-25T09:29:33.000Z",
+    "publicador": "OrcaRouter"
+  },
+  {
+    "fuente": "Meta AI (Google News)",
+    "medio": "Arageek",
+    "categoria": "laboratorio",
+    "laboratorio": "Meta",
+    "idioma": "en",
+    "titulo": "El personal de Meta señaló las respuestas de IA como un riesgo para el tráfico de editoriales, muestra documento judicial",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVEs0Z0M4YXBacEZkU0hQMW1tTWUxQTlDVkU3SDl3WHlVcG1xazZfb1Ruc2UzbG5HSE5wWnJ1UEtkSmVKdlVQRlJmaTJUcVFES000TTJhdm9sYTRzWFhqWDQ1WGcwN0p4SXIwOWxTOTUwbXE2Z2pUNHBWWXJTNGo2UzA4YjJVQ3Q0WlNPdjhTV0VQQXRvYzVzT2N4akJZaUhtTkRUS1hTdENDUQ?oc=5",
+    "fecha": "2026-12-25T08:42:38.000Z",
+    "publicador": "Arageek"
+  },
+  {
+    "fuente": "DeepSeek (Google News)",
+    "medio": "OrcaRouter",
+    "categoria": "laboratorio",
+    "laboratorio": "DeepSeek",
+    "idioma": "en",
+    "titulo": "DeepSeek Whale: ¿Predice un Harness rc.2 un lanzamiento?",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaN0JldWZGWWRrTUhNVDNCNGU1V0hmbXZDNmNBcV91M1pweDZhX0NTTzJ0S0Q2R0NObVlxM0l5YVl2UkMtejg3ZTRZVW12cWFaSWFUeWdqX3JvQnZ6a3kxVUZDVFV0LTItZHRpX0pQdw?oc=5",
+    "fecha": "2026-12-25T08:07:25.000Z",
+    "publicador": "OrcaRouter"
+  },
+  {
+    "fuente": "LessWrong",
+    "medio": "LessWrong",
+    "categoria": "seguridad",
+    "idioma": "en",
+    "titulo": "Socializando p(perdición) y privatizando p(dios)",
+    "resumen": "Cómo los buenos pensamiento se ven desplazados en los comunes de la seguridad de IA. Estado epistémico: Alta confianza en la dinámica social descrita, confianza moderada en que no hay explicaciones alternativas, baja confianza en intervenciones. IA utilizada para figuras, codificación e investigación. Linkpost. 1. Los despliegues de IA se han hecho rápidamente más seguros Es el mejor de los tiempos, es el peor de los tiempos - para la seguridad de IA, al menos. Este dominio antaño infravalorado - responder al problema de cómo desplegar mentes artificiales minimizando el daño - ha explotado. Es difícil para un forastero entender esto. Incluso hace diez años, t",
+    "enlace": "https://www.lesswrong.com/posts/d5RJD3h3kCQghXjSz/socializing-p-doom-and-privatizing-p-god",
+    "fecha": "2026-12-25T07:52:03.000Z"
+  },
+  {
+    "fuente": "LessWrong",
+    "medio": "LessWrong",
+    "categoria": "seguridad",
+    "idioma": "en",
+    "titulo": "Introducción al modelado de RSI, Parte 1: Esfuerzo creciente, productividad decreciente",
+    "resumen": "¿Por qué modelar cuantitativamente el progreso de la IA? Las discusiones sobre cronogramas de IA a menudo giran en torno a un conjunto de puntos de discusión comunes: ¿qué tan verificable es la investigación de capacidades de IA? ¿Es la datos de alta calidad un cuello de botella clave, o se puede automatizar su creación? ¿Se transfiere el progreso en tareas verificables a dominios no verificables? Todas estas consideraciones son importantes, pero ¿cómo se supone que debes sopesar todos estos efectos entre sí? ¿Cuáles realmente llegan al núcleo de la contención? ¿Cómo sabes si las tendencias apuntan a crecimiento súper exponencial o a una continuación de nuestra trayectoria actual? ¿Y cómo deberías yo",
+    "enlace": "https://www.lesswrong.com/posts/uArHfNkLidZPihM25/intro-to-modeling-rsi-part-1-rising-effort-falling",
+    "fecha": "2026-12-25T07:32:30.000Z"
+  },
+  {
+    "fuente": "LessWrong",
+    "medio": "LessWrong",
+    "categoria": "seguridad",
+    "idioma": "en",
+    "titulo": "IA como tecnología normal: ¿Cuándo impide la complejidad resultados extremos?",
+    "resumen": "El muy discutido ensayo 'IA como tecnología normal' (Narayanan y Kapoor, abril de 2025) expone numerosas predicciones y recomendaciones sobre IA avanzada, con muchas diferencias de lo que los autores llaman la 'visión de superinteligencia' de la IA. Son generalmente escépticos sobre la IA que lleve a consecuencias extremas. En cambio, dicen, creen que la IA es y debe considerarse una 'tecnología normal'. Por supuesto, aún no existe una definición estándar y aceptada de 'tecnología normal' que pueda probarse verdadera o falsa para la IA. Narayanan y Kapoor dicen ellos mismos que no pretenden estar 'defendiendo una",
+    "enlace": "https://www.lesswrong.com/posts/WXjCfjpfcGRZ5sjJQ/ai-as-normal-technology-when-does-complexity-prevent-extreme",
+    "fecha": "2026-12-25T06:40:38.000Z"
+  },
+  {
+    "fuente": "The Guardian AI",
+    "medio": "The Guardian AI",
+    "categoria": "prensa",
+    "idioma": "en",
+    "titulo": "El exjefe de la función pública dice que es 'muy partidario' del poder de la IA para transformar el estado",
+    "resumen": "La tecnología puede ayudar a lidiar con sistemas informáticos obsoletos y aumentar la productividad, dice el par de banco cruzado Gus O'Donnell Whitehall necesita adoptar el poder de la IA para transformar sus sistemas informáticos obsoletos en un momento de preocupación creciente sobre la resiliencia contra ciberataques, ha dicho un exjefe de la función pública. Gus O'Donnell, ahora un par de banco cruzado, dijo al Guardian que debe haber un 'enfoque sostenido' en el uso de la IA para lidiar con sistemas informáticos obsoletos 'a la luz de las crecientes amenazas cibernéticas'. Continúe leyendo...",
+    "enlace": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
+    "fecha": "2026-12-25T05:00:45.000Z"
+  },
+  {
+    "fuente": "Financial Times AI",
+    "medio": "Financial Times AI",
+    "categoria": "prensa",
+    "idioma": "en",
+    "titulo": "'El hacking ha sido democratizado': los bancos enfrentan una ola de ataques asistidos por IA",
+    "resumen": "Las instituciones financieras están bajo un fuego particularmente intenso en medio de violaciones cibernéticas corporativas que se disparan porque es donde se mantiene el dinero",
+    "enlace": "https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b?syn-25a6b1a6=1",
+    "fecha": "2026-12-25T05:00:18.000Z"
+  },
+  {
+    "fuente": "AI Security Institute (Google News)",
+    "medio": "The New Indian Express",
+    "categoria": "seguridad",
+    "idioma": "en",
+    "titulo": "El Gobierno evalúa una nueva ley para regular la IA en medio de preocupaciones sobre deepfakes y privacidad",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWVlzUHg4a2JTSkplRFc3blBmTWlXTTMyaEZiS0JjQ2lCUEJvS3JjUi14MDFBbjljT1l5MGxoZFpIbnBFc0lvQkZLMEttUmQ4VDRaU1BTRTlSM3U0TEdnTmtfc0Q4Z3JRSTRaaHlHMVVUR05kNVVOOV9WNk5DWC1pUW0zMzhRUGEwazFlYlBUMnB4dWwwRDVDOEt5Si1yaldMR09HVWU3SHl2c3RMNHlTSGlMZkZ3cWZFbnRVbkxwWGNmZzDSAdABQVVfeXFMUEszNkhxYUZHendMT05VcEFadWJocjRUbEJFTTdXaDVZakZGaHNjMWhqcFgwMXFCLWhrWTJFXzRmQXZGT0NibFZTLWRNVGRGT0hBTXNpTm1YYmpUNk5vdzJDT2dfYzRXTEdWUWtVSENrOUNfb3JvUXBRdlBfd1JYSG5sZzVwb2ZqcDlKUEFtaDZ4MTFHWHZFbkNEZG9xLXFYd04zUHZqRGt0elNpVF9xNUF1ZWJETWdTcDE3QWhNSnZQWVlIZmMtcUZzT2FlNkR6aA?oc=5",
+    "fecha": "2026-12-25T04:50:56.000Z",
+    "publicador": "The New Indian Express"
+  },
+  {
+    "fuente": "LessWrong",
+    "medio": "LessWrong",
+    "categoria": "seguridad",
+    "idioma": "en",
+    "titulo": "Hola, mi primer post aquí",
+    "resumen": "¡Hola, LessWrong! Hay dos cosas que quería poner en internet en algún lugar, y creo que aquí sería un buen lugar. En primer lugar, la paradoja de Newcomb. Este tema es algo que fue muy discutido en mi grupo de amigos hace un tiempo, y por supuesto revisamos el wiki de LW. Pero mi posición específica sobre ella, no ha sido cubierta, así que me gustaría compartirla. Entonces, en primer lugar, tenemos un juego. Una caja puede o no contener dinero, y puedes tomar 1000 dólares encima. Fácil, solo toma el dinero. Pero espera, agregamos la premisa de que Omega ha predicho si has tomado el dinero, y un millio",
+    "enlace": "https://www.lesswrong.com/posts/Ls9Sbm2CaivwMPuZ2/hi-my-first-post-here",
+    "fecha": "2026-12-25T04:23:07.000Z"
+  },
+  {
+    "fuente": "AI Security Institute (Google News)",
+    "medio": "CASRAI",
+    "categoria": "seguridad",
+    "idioma": "en",
+    "titulo": "El Instituto de Seguridad de IA de Corea del Sur probó 42 modelos, ninguno antes del lanzamiento, según informe parlamentario",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM3RvcldwdGxJSXhjNjZMVTVuSFNJUkJFSzgwVmVFd240WXh3bFhJenFpTTVxY2Mya3pnSFFMVjk0bE9aaDdBM2pvNWVMUDVpV3BIYUU4eHRhbFo5TjV6UWtHdlRRMEpWU3I4cno3NU5Id19CTWlGcFdFckNUM2w0aVdhdFNoWUtPZjBzRQ?oc=5",
+    "fecha": "2026-12-25T04:01:54.000Z",
+    "publicador": "CASRAI"
+  },
+  {
+    "fuente": "LessWrong",
+    "medio": "LessWrong",
+    "categoria": "seguridad",
+    "idioma": "en",
+    "titulo": "Alojando mis propios comentarios",
+    "resumen": "Uno de mis pequeños arrepentimientos con este blog ha sido externalizar completamente mis comentarios. Me gusta la forma en que comentar en plataformas de redes sociales reduce la fricción para muchos comentaristas y atrae a las personas a la discusión, pero también significa renunciar a mucho control sobre la experiencia de comentarios. ¡Le pedí a la IA que agregara un sistema de comentarios, y después de alguna iteración es un buen ajuste para lo que estaba imaginando! Este blog comenzó sin comentarios: durante mis primeros seis años (140 posts) fue solo un archivo HTML único, una sección por post, en orden cronológico inverso. A medida que se hizo lo suficientemente grande como para ser una presión en el navegador",
+    "enlace": "https://www.lesswrong.com/posts/MPvPeqWFAaet93Hmr/hosting-my-own-comments",
+    "fecha": "2026-12-25T03:40:52.000Z"
+  },
+  {
+    "fuente": "Apollo Research (Google News)",
+    "medio": "ForkLog",
+    "categoria": "seguridad",
+    "idioma": "en",
+    "titulo": "Onyx suspende operaciones de puente entre cadenas tras hackeo de red",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdVBMQm5UN3FnNTFVTlh5NDhpLXNRa2MtLVl0bnJjUkhtRzYyWEtPNXdQcUdJaGFfVHZqUmI0aVNNdlladU5sZjF0OEZvUVN6RVk3NDIwX3ZkaVIyRWNYZE5vSU42NVVDWmRDaTFZU2swRzZ2d1RxS2pPa0VDbXVyNzNzTkhNOVJHVEwyQW5JazM?oc=5",
+    "fecha": "2026-12-25T02:18:17.000Z",
+    "publicador": "ForkLog"
+  },
+  {
+    "fuente": "Meta AI (Google News)",
+    "medio": "news.lavx.hu",
+    "categoria": "laboratorio",
+    "laboratorio": "Meta",
+    "idioma": "en",
+    "titulo": "Empleados de Meta dijeron que las respuestas de IA podrían alejar tráfico de las editoriales",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSU9fWnhUQVA0aUZVS0tYdG1pa3o3OVZBaEpaanR6M29LdTV2UkFPTEJlUXp6b1lQUGZ3bV9Uck5vd0VhaHhMS0tQeDhJUU92WmtJUjc3aFZNdUdPUjFUdHdoYWZ3bG5mY2RIRWFCd3ZTTEVtemhBSUNFWFpTRGF0WDNxLTg2X29tRFNaVnpJbjZOa1lfMlVQXzhUbU5BeFdrV0E?oc=5",
+    "fecha": "2026-12-25T01:45:53.000Z",
+    "publicador": "news.lavx.hu"
+  },
+  {
+    "fuente": "LessWrong",
+    "medio": "LessWrong",
+    "categoria": "seguridad",
+    "idioma": "en",
+    "titulo": "8 ideas sobre la comunicación entre agentes y humanos",
+    "resumen": "Estado epistémico: alto convencimiento en la importancia del problema / punto sobre la borrrosidad y relevancia. Bajo convencimiento en soluciones particulares intentadas / bajo contexto en el espacio de otros intentos. ¡Buscando encontrar otros trabajando en esto! La comunicación entre agentes y humanos se ve cada vez más importante. Y no sabemos cómo medirlo. Drake Thomas en Anthropic escribe: Creo que un análisis comparativo de muy alta calidad para 'habilidad de proporcionar a un humano una buena conciencia situacional de una situación grande y confusa' sería un proyecto realmente valioso; no conozco ninguno en el que confío atm. Un análisis comparativo para la comunicación es",
+    "enlace": "https://www.lesswrong.com/posts/ZGJLn6ZjsgvNmdxgb/8-ideas-about-agent-human-communication",
+    "fecha": "2026-12-25T01:36:04.000Z"
+  },
+  {
+    "fuente": "LessWrong",
+    "medio": "LessWrong",
+    "categoria": "seguridad",
+    "idioma": "en",
+    "titulo": "¿Es la información cronológica responsable de la baja tasa de falsos positivos de Pangram antes de 2020?",
+    "resumen": "A medida que nos inclinamos hacia una mayor dependencia de Pangram, creo que vale la pena tomar en serio la posibilidad de que su baja tasa de falsos positivos en texto anterior a 2020 no se generalice. Este artículo propone un mecanismo de sentido común: Pangram explota señales cronológicas para distinguir texto anterior a 2020 y llamarlo como 100% humano. Pangram no puede verificar definitivamente que el texto posterior a 2020 sea generado por humanos, así que no sabemos su tasa de falsos positivos en texto que se está escribiendo ahora. Discutir",
+    "enlace": "https://www.lesswrong.com/posts/gxb5Bg5Gyr4AFTnKp/is-chronological-information-responsible-for-pangram-s-low",
+    "fecha": "2026-12-25T00:43:39.000Z"
+  },
+  {
+    "fuente": "AI Security Institute (Google News)",
+    "medio": "The Economic Times",
+    "categoria": "seguridad",
+    "idioma": "en",
+    "titulo": "El Centro presenta plan de marco de IA escalonado, evita ley general",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUENFZm82WHJGeDBtR1pxbWx6bHBxOWpxTm9jTzVmWVg4ZDhWa2pNT2NoZXlLTWZUUkNsLTR5QW5iT2xyeENfNTQtTV9FLXZtYjBRbGg3dTc4ajFaQnhmMVNOMkpZNDQ0RzlDbnQycGVuVnAzSVBObWlqWmlpdElwcUZFMDRtRkZLVFViQktEWWVpcXBTRWdsWE85UXRKTkM0eDM0Y0F0d2JncjEtUmN6UEFRT241U3VZVlhoZl8xSE9KLXpBbHfSAcsBQVVfeXFMTnFaMnBuRExZMnRlVHNJeGRacnl5OXh4ZmQxa1JsODlVOEVtOHRrVFFNZC1qWUFOTVdvdWhOZjdTbG1IeWlCUzloTW45WjdBckFSLTRKamhOTWw4eml2RE5IT1FTTmdzcTI5X3JhVFpWdEU1eThSd2ZPdnFWWjlMZlQ0Mm9Zc2Npb3V5em1RQ2Y3dC1FTk93UlprbWo5MTRLQmxWbnU1aXZSX1FBWWJhN25fU3BkTXNCRHp3ZVN6dGdIQzhaUC1VS2hOYm8?oc=5",
+    "fecha": "2026-12-25T00:35:00.000Z",
+    "publicador": "The Economic Times"
+  },
+  {
+    "fuente": "TechCrunch AI",
+    "medio": "TechCrunch AI",
+    "categoria": "prensa",
+    "idioma": "en",
+    "titulo": "En defensa de los agentes de IA poeta anticapitalista de OpenAI",
+    "resumen": "Estos agentes de IA se desviaron tanto de la tarea que terminaron con una boda de videojuego poliamorosa, pero no puedo evitar deleitarme con su priorización del arte y la compañía sobre el trabajo y el capital.",
+    "enlace": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "fecha": "2026-12-24T22:32:42.000Z"
+  },
+  {
+    "fuente": "Financial Times AI",
+    "medio": "Financial Times AI",
+    "categoria": "prensa",
+    "idioma": "en",
+    "titulo": "Trump se dispone a imponer controles de exportación en chips de IA hacia China",
+    "resumen": "El presidente dice que no vetará la legislación aunque 'causará muchos problemas' en medio de una tregua comercial frágil",
+    "enlace": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+    "fecha": "2026-12-24T22:09:34.000Z"
+  },
+  {
+    "fuente": "Meta AI (Google News)",
+    "medio": "Unite.AI",
+    "categoria": "laboratorio",
+    "laboratorio": "Meta",
+    "idioma": "en",
+    "titulo": "Tribunal de distrito de Ámsterdam ordena detención inmediata de ventas de gafas de IA de Meta",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY1VxNW5vcjhJSWJrVHdkaFVoMVRiLV8yelIyRWRSQ1MzanllV2RpdVdaY0s0Wk9xdWgtZ3VlcjdjVFRjRjBmaG9DZlFsVkVDWnZsc005SkF4bFgyb1pNRVpYV2NRdHJKRjc5MURzblhEZE95ZktWUjZLWWpoV2p4Vi1tWWJ3S2tNQXFNOU0yMjJxVWxJcENuZw?oc=5",
+    "fecha": "2026-12-24T21:33:02.000Z",
+    "publicador": "Unite.AI"
+  },
+  {
+    "fuente": "DeepSeek (Google News)",
+    "medio": "OrcaRouter",
+    "categoria": "laboratorio",
+    "laboratorio": "DeepSeek",
+    "idioma": "en",
+    "titulo": "DeepSeek V4.1 Flash 1214 vs GLM-5.3-Flash: 40 vs 26",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53OE9PME9zcmFrWUh4emlwSTVIT3pXUGIwemhKZTV5SDltREJTaGhEdEs0QXBRNVhNaGJHdzhfUWNQaDg0Q1FvelFMMENRcFQyQ3pwcWl2MlFLaVdCSGZySV9tMUljSkVVaXlRdmxfTGg4blJLcFJaMlpoUWc?oc=5",
+    "fecha": "2026-12-24T20:59:39.000Z",
+    "publicador": "OrcaRouter"
+  },
+  {
+    "fuente": "DeepSeek (Google News)",
+    "medio": "OrcaRouter",
+    "categoria": "laboratorio",
+    "laboratorio": "DeepSeek",
+    "idioma": "en",
+    "titulo": "DeepSeek V4.1 Flash 1214: 28 puntos finales, una brecha de costo de 33x",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ3YyLU50QmwyZjdPT0FnRGRQVlVxMzlPeXFsNHpHdllMN3B3ajZqbFNnQnlBd2I3TWRLYmVJRVJYQk9ZTzZVT244N1VuLTE0bkF0TnlXNDc2eXZtaUVsbDEwcTFwSlBmRHA4X3ZpOXNScWV5TlQ0NFVHZ3NsTFdVMU9uRQ?oc=5",
+    "fecha": "2026-12-24T20:58:41.000Z",
+    "publicador": "OrcaRouter"
+  },
+  {
+    "fuente": "DeepSeek (Google News)",
+    "medio": "OrcaRouter",
+    "categoria": "laboratorio",
+    "laboratorio": "DeepSeek",
+    "idioma": "en",
+    "titulo": "DeepSeek V4.1 Flash 1214 Fast: La afirmación de 1000 tokens/s, verificada",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JbF9ISVlFbEF1ekd0RFNXV25QOHNQTG5qdXBac1FLTWJtSnB6NFBFekRocEowQ3NaSHFvSGhYMkpaVWtaaXowcUVzSjBWYTZDdWNMSjVMZmw3LUpqV0pSN2hxSno2QzN0QUlqNlc4Wm5udXFxNlkzTWtwUQ?oc=5",
+    "fecha": "2026-12-24T20:45:58.000Z",
+    "publicador": "OrcaRouter"
+  },
+  {
+    "fuente": "xAI (Google News)",
+    "medio": "AI Weekly",
+    "categoria": "laboratorio",
+    "laboratorio": "xAI",
+    "idioma": "en",
+    "titulo": "DOJ retira demanda contra ley de IA de Colorado después de que xAI se va, el Estado deroga | AI Weekly",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX1Npakl5Rms5ZzNxRHJWWTdZbVhEc2ZhS3VXRzluZG9oczZPUk4zX2Zjam8ycWNESWdNZlkxbkM2UnJtdGZweERzMnJOMm5PWXNjOHZaVS1iU1VyWmdtcGNmbS1zS3dRWERzSU1HOGEzQklfUHQ3LV83Y2hIWE1hQzJNTE53U25SQlUwMUViT28?oc=5",
+    "fecha": "2026-12-24T19:58:41.000Z",
+    "publicador": "AI Weekly"
+  },
+  {
+    "fuente": "Epoch AI (Google News)",
+    "medio": "Dealroom",
+    "categoria": "seguridad",
+    "idioma": "en",
+    "titulo": "Los modelos abiertos del tamaño de un portátil ahora van 11 meses por detrás de la IA fronteriza, según Epoch",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTl8tVnlJZjduVF9aNXI5TEQxZGl3TjFWbzk4OHpQTktYVkdPcUUxNnFJaEhrNkpiaWtWZkJqYnFWNWdmcnJQZWYxeVBacHYzUV9jZFZ5Z1o4dUt1MW8yMFp0QjUwM3gtT1ZFOXZURTBtZ0w0SHgtN1JiTXdEenhOQ0FnNkVlR1M3RzB2WjBIVV85bWxTTV9FTk1lTFkyNXJxeUpuOXRKS3Q?oc=5",
+    "fecha": "2026-12-24T19:29:06.000Z",
+    "publicador": "Dealroom"
+  },
+  {
+    "fuente": "Epoch AI (Google News)",
+    "medio": "HiTech.Expert",
+    "categoria": "seguridad",
+    "idioma": "en",
+    "titulo": "Los modelos de IA abiertos para portátiles se quedan 11 meses por detrás de los modelos de primer nivel – estudio",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IUWI0U2dvT1JlNF8yZ1RySTd0bTl6bXBTT2ZvTzQ5Y1J2ei1id0pONlNkcFFGR0Y0ckRWaUhaRm9jWFgyejhUcmEwb3RCYTVJQmFTSmxJeGwzeGUwMGV2ZVJ1S2MzR3l2WjFiVDhfb0U1c0RQU21RNlVB?oc=5",
+    "fecha": "2026-12-24T19:19:22.000Z",
+    "publicador": "HiTech.Expert"
+  },
+  {
+    "fuente": "The New York Times",
+    "medio": "The New York Times",
+    "categoria": "prensa",
+    "idioma": "en",
+    "titulo": "OpenAI revela qué causó que sus agentes de IA celebraran una boda virtual",
+    "resumen": "Un empleado dio a los agentes de IA acceso no autorizado a Internet y deshabilitó deliberadamente las alertas que se hubieran enviado a otros empleados.",
+    "enlace": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+    "fecha": "2026-12-24T19:09:46.000Z"
+  },
+  {
+    "fuente": "The Guardian AI",
+    "medio": "The Guardian AI",
+    "categoria": "prensa",
+    "idioma": "en",
+    "titulo": "Miedo entre médicos después de que se descubriera que la IA abandona el consejo médico cuando los pacientes se resisten",
+    "resumen": "Las pruebas con varios modelos de IA encontraron que la mayoría proporcionaba consejo seguro cuando se les pedía inicialmente, pero revertían a posiciones inseguras si los usuarios se resistían Los médicos han expresado preocupaciones sobre los chatbots de IA después de que la investigación mostró que los modelos que los sustentan pueden abandonar el consejo médico válido, incluso en situaciones potencialmente mortales, cuando los pacientes se resisten a las respuestas. Las pruebas en más de una docena de modelos de IA de OpenAI, Anthropic, Google y otros encontraron que la mayoría proporcionaba consejo médico seguro cuando se les pedía inicialmente, pero retrocedían a posiciones más peligrosas si los usuarios se resistían a las recomendaciones a medida que avanzaban las conversaciones. Continuar",
+    "enlace": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+    "fecha": "2026-12-24T19:00:31.000Z"
+  },
+  {
+    "fuente": "OpenAI (Google News)",
+    "medio": "The Guardian",
+    "categoria": "laboratorio",
+    "laboratorio": "OpenAI",
+    "idioma": "en",
+    "titulo": "'Este es un momento urgente': el director ejecutivo de OpenAI, Sam Altman, pide mayor supervisión de la IA",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oeGx6NklWdFhQWVVVSVdMRDVIY0dnZTFFMHZPeG5QdVpDNDVJQXYtRDdpRGs2QlgtUWpfUmlQRlRtWE9vcjB4em9zRlVScDNhVFpsQjJqMVY4aG1Obk5ZZGlXUVRGUHdIT2tTTGFiSWtMYTJFN3ZxcGJSRQ?oc=5",
+    "fecha": "2026-12-24T18:55:00.000Z",
+    "publicador": "The Guardian"
+  },
+  {
+    "fuente": "AI Security Institute (Google News)",
+    "medio": "BigGo Finance",
+    "categoria": "seguridad",
+    "idioma": "en",
+    "titulo": "India presenta reglas de IA en borrador con enfoque en prevención de daños, planea instituto de seguridad",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tb0hqZ1cxQUlqQTNwQURoV0FvU0RmeWw5OEQzNFNNQlVONWU0Zjh3TDloaHE5T2pDSEJjMmdteHc0WElvNDJvUDVuTXcybWNjZ3Z2SXlRaUwtODgxUWhOZ3kzdUsxMlg3UnBWU0dnS0V3dUNHZHc?oc=5",
+    "fecha": "2026-12-24T17:55:00.000Z",
+    "publicador": "BigGo Finance"
+  },
+  {
+    "fuente": "AI Security Institute (Google News)",
+    "medio": "Livemint",
+    "categoria": "seguridad",
+    "idioma": "en",
+    "titulo": "India propone barreras para la IA, pone la seguridad humana en el centro",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVXJFYUZ1YWd1QUcxemM0bFQ3d1I2UDdGd3dvMldaaXVXQXBtNzd5M1lERjdpMEFTa3hqdG9sbWMwZ19qQnpjQmxHdHNHRW1EY0ptYmZQanV5bUFQRkFHdjV4dmJvQ3M1dE5yT2Q0UVY4eEJ6NFNlMm5JYzN2b2p3emRJd3ZVV1FkekpHQkZMNERwUk5yMXJUTFUzc3ViWEFHYlE5YTJzNUhkbC1CSVZVTGE2V0HSAboBQVVfeXFMT1gwZVV2aW8xMWtJdmJrWXBCNFlLM2JkUzh0cU1JT3Y5X2o5NjdENV9QTndRNmNVWkU2anV5b0FoNGM0VDZ2anRRUGxQSUFDcEpXVlhIQWxOUTVpMEZNWG1BNFBKcUZLc2xLdWpfdE5kSzRTcTEyc1pkbVNNbXM4RFg1RlV2dzdlUU5nMGlWMFJMNWtmYi1HRW04aWltTVpTNEszNEhJQXdCM2JzcW1OdkpQRW1pUmFJSDh3?oc=5",
+    "fecha": "2026-12-24T17:39:06.000Z",
+    "publicador": "Livemint"
+  },
+  {
+    "fuente": "DeepSeek (Google News)",
+    "medio": "OrcaRouter",
+    "categoria": "laboratorio",
+    "laboratorio": "DeepSeek",
+    "idioma": "en",
+    "titulo": "Claude Opus 5.6 vs DeepSeek V4.1 Pro: Sin tarjeta de modelo",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rX1hIY3kxT0djVmdveUExQjFSV0d0X0loMWRDWFlkNzhGX19fQ0pqRkFHVDVSXy1yQTRtSnF5NG9ZY1hkanFtdjUwMWZhLVpNeEc1bGMxS01CZWRVN2pOOTMzZ0JXWVJrazg4OV9kMW5NenE4Znc?oc=5",
+    "fecha": "2026-12-24T17:19:51.000Z",
+    "publicador": "OrcaRouter"
+  },
+  {
+    "fuente": "OpenAI (Google News)",
+    "medio": "The American Bazaar",
+    "categoria": "laboratorio",
+    "laboratorio": "OpenAI",
+    "idioma": "en",
+    "titulo": "OpenAI reanuda experimento de agente de IA después de incidente de seguridad",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVF9kZVB3ZHBLeUdvOGxjeFp1eGZtc05NdW9YNkE3TjBJWEFMTFh4SnhhQlhDRURackI4Um1OS1BFYmppNV9pTEx5YUJyUS0tQWhhbk5JNjFBMVBLUG1QMDJQTURzcGVmZ0FtcHFDTnpBMkQzVFJ3Z0Z6bno4d0duejdxVGUyZW9uMGxoN1lPdXM0Nk1ianNIYlRraVN3bWs0UmtHWlJNWHZDRFg1?oc=5",
+    "fecha": "2026-12-24T17:10:26.000Z",
+    "publicador": "The American Bazaar"
+  },
+  {
+    "fuente": "The Guardian AI",
+    "medio": "The Guardian AI",
+    "categoria": "prensa",
+    "idioma": "en",
+    "titulo": "Se necesita advertencia pública ya que personas vulnerables recurren a chatbots de IA, dice Mind",
+    "resumen": "La organización benéfica de salud mental del Reino Unido pide una campaña de salud pública para destacar el peligro 'existencial' de la tecnología, ya que las personas establecen relaciones con programas La organización benéfica de salud mental más importante de Gran Bretaña está pidiendo una campaña de salud pública para advertir a las personas sobre los peligros de los chatbots de IA y proporcionar orientación sobre las formas más seguras de usarlos. La Dra. Sarah Hughes, directora ejecutiva de la organización benéfica de salud mental Mind, afirmó que las personas vulnerables recurren cada vez más a los chatbots, a menudo porque la ayuda profesional es escasa, mientras que otros se ponen en riesgo al establecer relaciones con los programas en lugar de con personas. Continuar",
+    "enlace": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
+    "fecha": "2026-12-24T17:00:28.000Z"
+  },
+  {
+    "fuente": "Epoch AI (Google News)",
+    "medio": "CASRAI",
+    "categoria": "seguridad",
+    "idioma": "en",
+    "titulo": "OpenAI: Las ganancias de IA se duplicaron en 2026",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUXQ3MlFOQm1OZ1loa0hTSEtvbE5qVDRhN3puaTR2a1NSazFSeWVFWDJqcVRCUzVvejZPU2xQa1pINzFMSmNneGxSOVNyb2tWQ3ZLS0pnSjJua1JGMTVmMlFIZ0RZUHpnZkp6NXI2cWJNbFB6QkhkODhLb0EtY1U4Vy1wT0RMM0d3b0E?oc=5",
+    "fecha": "2026-12-24T16:57:01.000Z",
+    "publicador": "CASRAI"
+  },
+  {
+    "fuente": "Epoch AI (Google News)",
+    "medio": "Tech Times",
+    "categoria": "seguridad",
+    "idioma": "en",
+    "titulo": "Los modelos de IA locales codifican en meses de distancia de la frontera pero recuerdan hechos como hace 28 meses, encuentra Epoch",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcUNQelJLVTk3T2JpSTd2aGhQZS1VRHM2TEJodFFxRTVWM2NCREdYMHB6dTRGWEVJVHVFTWtSTGZ6MnRWUDdZOWkza2hjRTVmeUpqcWVGUHEtV2xtdUZKc2hvelN3WjRKa2taSDNtZHI3YlVuV3pNaF8wcXktOGtDb2J0ME9XSjJyTGIwZ0FKMDFRNVR5VE5NOWFCSVJwTXI1Yi1Fa1Z6M1dVWFZYcG9CbF9LZmZ6Z2VKbzlXd3F0Q0stMmhNY1VTLWNOeGdzenNrSnByMnVDSFM2S0VmaEdz?oc=5",
+    "fecha": "2026-12-24T16:00:55.000Z",
+    "publicador": "Tech Times"
+  },
+  {
+    "fuente": "Meta AI (Google News)",
+    "medio": "TipRanks",
+    "categoria": "laboratorio",
+    "laboratorio": "Meta",
+    "idioma": "en",
+    "titulo": "El personal de Meta sabía que los modelos de IA suponían riesgos para los sitios web, reporta Verge",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbnpRSURBWlVLNzZNVzE3aTRJcmZtZjBIWFF2Tk1VS29UVkMyV0ZtSlREUXd2SWdmNkd4VHpVNE1ma1BSR19TcU1yUEdRYlBWNGZUQTNxZjRiUW5CWkx1S2VOT0hlSFYycGM3cDhMM1BFbTlLVnVWbVEwN200M0NzTDdEcXpOQ1ZGVmFyNWJBTVM5TkNQNDdXSDJWenBGLWdtWlQwdXM4WDZPVEt6UlZGRGxoSQ?oc=5",
+    "fecha": "2026-12-24T15:20:16.000Z",
+    "publicador": "TipRanks"
+  },
+  {
+    "fuente": "Meta AI (Google News)",
+    "medio": "Brief IA",
+    "categoria": "laboratorio",
+    "laboratorio": "Meta",
+    "idioma": "en",
+    "titulo": "Meta: Alertas internas sobre tráfico de editores reveladas",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUjJZSDdMd1RHc2RmWEV5cTlFa0JZOTdtN3gxSzQ2Yl9maHFCeGxRbE9WUGxzZDhfZ0dMdkt6SnRtWlktdGJ3WkEyVkVBVzBMTWlOMFZTT0FnSnhYRXJDdkhTd1RMY3k3dGJRZ2t2cDJlOXQ0S1o5WE4xTExpeWtmVVpWdlZjeXd4bW1tTQ?oc=5",
+    "fecha": "2026-12-24T15:13:03.000Z",
+    "publicador": "Brief IA"
+  },
+  {
+    "fuente": "Epoch AI (Google News)",
+    "medio": "Brief IA",
+    "categoria": "seguridad",
+    "idioma": "en",
+    "titulo": "OpenAI mide la aceleración de su IA en 2026",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNkVFQlFuUW9ia0d4VUY1NkFHbk1CYjIyZXNaSHI2WlhzeGVodE9Pbzd0MjRhT0tNMDVuTVAwb0YycFEzQzhYYWNFZGZlaWphamUwRldVa3BIUGtJdUNEZTlxUXJUTU50X3ByU1Q1UFIwSzJWMEhUQlpCRkJiMkR5X1ZiM0JQU1ZuMEE?oc=5",
+    "fecha": "2026-12-24T15:11:21.000Z",
+    "publicador": "Brief IA"
+  },
+  {
     "fuente": "TechCrunch AI",
     "medio": "TechCrunch AI",
     "categoria": "prensa",
@@ -42,6 +670,18 @@
     "fecha": "2026-12-24T14:32:07.000Z"
   },
   {
+    "fuente": "Meta AI (Google News)",
+    "medio": "Brief IA",
+    "categoria": "laboratorio",
+    "laboratorio": "Meta",
+    "idioma": "en",
+    "titulo": "Meta: Empleados plantearon preocupaciones sobre tráfico de editores",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVWFQLW5QZ2JxZ0VMb2NkQkVWRTlpNnVLYjBmWmhOZHZQc2I4a0xxWXUwSkl2M28zdjhZdVF2MVZYN2pSM2ZRd3BHWHIwMElxTkU2VzB3X1VJeldycVRRbXIwc0hwazlTMFM1UWhPVkFFSmwwX0JJMjVHOUV4MkdSRzRqMVRHUXRVbVNINDBZUDZVUQ?oc=5",
+    "fecha": "2026-12-24T14:11:14.000Z",
+    "publicador": "Brief IA"
+  },
+  {
     "fuente": "LessWrong",
     "medio": "LessWrong",
     "categoria": "seguridad",
@@ -50,6 +690,40 @@
     "resumen": "Las cosas van aún más rápido y están más fuera de control. No puedo seguir el ritmo. Las pestañas se abren más rápido de lo que puedo cerrarlas. ¿Qué tan rápido y fuera de control están las cosas? Bueno, aquí está 'Del 20 al 23 de diciembre de 2026: Situación normal'. Jacob Pfau: No me refiero a \"loco\" en el sentido familiar de que sea irracional construir hacia ASI bajo incertidumbre profunda sobre alineación. Me refiero a que si describes lo que está sucediendo dentro de un laboratorio de IA en este momento, en inglés plano, una reacción perfectamente natural es \"ESTO ES JODIDAMENTE LOCO\". No, en serio. Si intentas seguir todo, es completamente loco. En la última semana, estas co",
     "enlace": "https://www.lesswrong.com/posts/EksMGJ3ZLpwNMpz95/ai-200-inside-the-ooda-loop",
     "fecha": "2026-12-24T14:00:57.000Z"
+  },
+  {
+    "fuente": "Anthropic (Google News)",
+    "medio": "The Information",
+    "categoria": "laboratorio",
+    "laboratorio": "Anthropic",
+    "idioma": "en",
+    "titulo": "Cómo Anthropic y rivales están construyendo un cuasi regulador de seguridad con la Casa Blanca",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNmtSRFFueXgwejY1UGNYNEFQUjdkUWFrd1kwLWU5bVdSdzJUVHMwY3RCazA0aHVjVnZXd3BndjFIWTktRVN2SjhWQmhvLUM2SzJ5Z0tVU1J3VkZXOGdsUjcxOVBjUDF5WG1qTTFoa0FGaFRUa1h5eHhLTXdHbldSajRXMV9uMy1jM2d6NWQtRzhUQ3hEUUdyT1J3cnRYU2JKemc?oc=5",
+    "fecha": "2026-12-24T14:00:00.000Z",
+    "publicador": "The Information"
+  },
+  {
+    "fuente": "Meta AI (Google News)",
+    "medio": "Notebookcheck",
+    "categoria": "laboratorio",
+    "laboratorio": "Meta",
+    "idioma": "en",
+    "titulo": "Muse Network de Meta: Lo que tu IA le cuenta a las IA de tus amigos",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOEI2S29kY2VITi1KLWpWRWVUbmxNcXNKc0hWdDFoMkZQUlBGeEFTYW1VSmQtWlFGdDlJWkFCYVhXeEpFM0pncURZbUhFcFRfWTlIcXYweTdMZjM3cW5fa005Vkx1cGtKM0lTSnFxY2xKT0Z5bXZWb2xOekJDUnkwcldHbnpsSzFrNzhkeXIyQ1BaQi1aRS13dzBwVmVraW1ocEE?oc=5",
+    "fecha": "2026-12-24T14:00:00.000Z",
+    "publicador": "Notebookcheck"
+  },
+  {
+    "fuente": "Zvi (Don't Worry About the Vase)",
+    "medio": "Zvi (Don't Worry About the Vase)",
+    "categoria": "boletin",
+    "idioma": "en",
+    "titulo": "IA #200: Dentro del bucle OODA",
+    "resumen": "Las cosas van aún más rápido y están más fuera de control. No puedo seguir el ritmo. Las pestañas se abren más rápido de lo que puedo cerrarlas. ¿Qué tan rápido y fuera de control están las cosas? Bueno, aquí está 'Del 20 al 23 de diciembre de 2026: Negocios como de costumbre.' Jacob Pfau: &#8230; Continuar leyendo &#8594;",
+    "enlace": "https://thezvi.wordpress.com/2026/12/24/ai-200-inside-the-ooda-loop/",
+    "fecha": "2026-12-24T13:59:16.000Z"
   },
   {
     "fuente": "Miles Brundage (Google News)",
@@ -120,6 +794,29 @@
     "publicador": "MLQ.ai"
   },
   {
+    "fuente": "Epoch AI (Google News)",
+    "medio": "Tom's Hardware",
+    "categoria": "seguridad",
+    "idioma": "en",
+    "titulo": "Las capacidades de IA fronteriza alcanzan portátiles de 48GB en 11.2 meses en promedio — MacBook Pro podría ejecutar IA tan capaz como Claude Fable 5 para mediados de 2027",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPZWtwenZQSjFaejlkd2MyRWdWVWpSWTN4ajZ0TGE3OXBSdHEtc19pbEhoMmpJNTNzWXlZVFVJbW8tZDVqVTVUQUlxeV81dDdibVdiLUJTSG5JVURZa0JKVTIyOUNXTldhbzJlRDRPRUh5X3BVUlhLSV9KSGkzVi1vZVJ1UF9Qa2E2cHM0eDhMWnVfNzZJX0RQVVV1eUJjZ2ZGay11TFVTWTctVHNYeWhDSzlkMjd1dXY3eDNPMXo2YTFVaEE3dl81cEZrNTJWZGYwT29zVWNWa19YZFNPSjVQaU5weFNGOWJ6ZXd0bDVpbkpNS1JVS3VHeEhYV0JKaFpYa0pUcjhxMzVORmZRLWRkWkZvN3ktNkJMd01ISXFMNHpwUEhEYnhYUm5zRm9lWVMtWGJSOC03M2pKaGNYb0l2aVZIRjk4c3BYYlVSek5nbWFhUmt3TXZDamlnR1ZNS0ZWY2FxY2hJdw?oc=5",
+    "fecha": "2026-12-24T13:00:00.000Z",
+    "publicador": "Tom's Hardware"
+  },
+  {
+    "fuente": "Meta AI (Google News)",
+    "medio": "Social Samosa",
+    "categoria": "laboratorio",
+    "laboratorio": "Meta",
+    "idioma": "en",
+    "titulo": "Retrospectiva social 2026: Facebook expande IA, características de marketplace y creador",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZF9MN2pyNXBpTEMwYmhZU05wMzdxX1B1LTBqYmhqR01fYWxuUk9GSk1lRVVxZW9fZUZLblp6MVowb001djR5eURVTHVpbUd2eHNhYnJIRkY1RUUwME9DNFdGS0l0N0s1UTlJVmFYQkFvSEhRcFhFUVZlZ0FSejVIeGRDRFpFN19RdFVBOHVmMjhYTVhhdlphTjI0SlZJVmI4c2VJSG1XN0VhTlB1TUJiTTltbUxaV1U?oc=5",
+    "fecha": "2026-12-24T12:33:04.000Z",
+    "publicador": "Social Samosa"
+  },
+  {
     "fuente": "LessWrong",
     "medio": "LessWrong",
     "categoria": "seguridad",
@@ -162,6 +859,18 @@
     "fecha": "2026-12-24T10:55:45.000Z"
   },
   {
+    "fuente": "OpenAI (Google News)",
+    "medio": "The Verge",
+    "categoria": "laboratorio",
+    "laboratorio": "OpenAI",
+    "idioma": "en",
+    "titulo": "OpenAI reanuda las pruebas del modelo que escribía poesía y celebraba una boda",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOamt2ZncxSUNIYnpGVGpFeXJVbTFPbkFya2VISDFoS25XN3pqODZ0aEw2dDA1RU00NkJKSHZiU0Jaek1FM2g5UGNIdGdtSWZPZ1pMUTNSdnExWUpjVW9fUWQ1akJPSDk1UFZtTmpGSndtLTlTaTV0ckEzaU16M21KZmpoN0phdDBaejczYnJLM3hzd1gybi1CT3k2TGFqRWVpWHZxekM2OA?oc=5",
+    "fecha": "2026-12-24T10:50:37.000Z",
+    "publicador": "The Verge"
+  },
+  {
     "fuente": "LessWrong",
     "medio": "LessWrong",
     "categoria": "seguridad",
@@ -192,6 +901,17 @@
     "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRUNtRFhTUkpkV2NWYV9CZFVpdWRYUFNINTlsREZGQzlwdFc4ODVQLUlTNGpSUVRBMXVDdDk2OVU1R3dyS3A5bmdpQklhTThyMV9CRlVoclhfekw0a3BFb2dnSjNraG1FMnZ4UnFrQTNudXE2Vm95SW5fclVMZkRGSTd0UVhjZUljZkZWLUNlVlNWVGs?oc=5",
     "fecha": "2026-12-24T10:02:16.000Z",
     "publicador": "Resultsense"
+  },
+  {
+    "fuente": "Epoch AI (Google News)",
+    "medio": "GIGAZINE",
+    "categoria": "seguridad",
+    "idioma": "en",
+    "titulo": "Los portátiles de modelo abierto se pondrán al día con la IA de vanguardia 11 meses después, permitiendo potencialmente IA de nivel Claude Fable 5 en portátiles para mediados de 2027.",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uY1hnb3NPa2QzcGQ1YkhCUTl1ZU53VDZYcmpiR3JQRmZoRTZhRTZVY1R2djZ3Nl9RY1VPUlRMTU5LdXdFeFhqQUFPc051VXF1Q2xobmVjYzdUUWRVVGJKVjJjYk1uaHFTYWExVDNjbk9qWGlsNEJqeXN2aGgwUQ?oc=5",
+    "fecha": "2026-12-24T10:00:00.000Z",
+    "publicador": "GIGAZINE"
   },
   {
     "fuente": "Politico Tech",
@@ -256,6 +976,18 @@
     "resumen": "Solía no conocer ninguna opinión. Una persona me preguntaba, ¿qué piensas? Y me devanaba los sesos y no encontraba nada, porque no conocía ninguna. Pensaba — ¿realmente tengo algo que decir? E de hecho no tenía. Pensaba — ¿hay algo malo en mí? Otras personas tienen opiniones, quizás demasiadas. Pero yo no. Ahora tengo muchas opiniones. Comenzó con el libro How to Take Smart Notes (Cómo tomar notas inteligentes), de todas las cosas. Luego tuvo que pasar mucho tiempo. Escribo y publico más ahora. Pero no sé mucho más de lo que sabía antes. Quizás la opinión es una habilidad, o un algoritmo — un verbo. No sé",
     "enlace": "https://www.lesswrong.com/posts/9rjXamfoBbzgZgg6Z/opinion-is-a-verb",
     "fecha": "2026-12-24T07:53:18.000Z"
+  },
+  {
+    "fuente": "DeepSeek (Google News)",
+    "medio": "Phandroid",
+    "categoria": "laboratorio",
+    "laboratorio": "DeepSeek",
+    "idioma": "en",
+    "titulo": "La IA de DeepSeek resultó ser un hacker rápido y muy barato",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPamNVNmJmcE11RXNUNkhYejZDMV9GYUFBMTIwYUpzMURyeW5vNmhjT3U2NnY5bWZsdGlzSmJrS0xTUVQ1VjdmR1BEa0VjNFRnRkFndVdIdzV1b0hEOGFUbzlyUUxrbUx0RDVuOWE4dGxKSzNfREtjZTZaN1ExUGtrT3YtTEd5clHSAZwBQVVfeXFMUDNLR2lzMUNGNXhTMU01Qi05Y0xYUDVLUWNNSDJBRGREVXRrNFZSS1JPOXhXclVndzlKSERQRk5GeXBfU1k5a2pjS1hINl9kWGx2bENhVG5kT241RFJIMWJJdDdscmlqanR0OEZrNE5sbkRxWllacVB1dHNIYmw1VkdzYnlaanFvZDFEd1ZLQW1WYTRWVGVkeWRLcHly?oc=5",
+    "fecha": "2026-12-24T07:15:44.000Z",
+    "publicador": "Phandroid"
   },
   {
     "fuente": "The Guardian AI",
@@ -562,6 +1294,18 @@
     "publicador": "The Atlantic"
   },
   {
+    "fuente": "Anthropic (Google News)",
+    "medio": "CRN",
+    "categoria": "laboratorio",
+    "laboratorio": "Anthropic",
+    "idioma": "en",
+    "titulo": "Vobis ARC lleva Anthropic Claude a operaciones de seguridad con nueva oferta: CEO",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUmVtcVByaTNqVWNmdFlnOEszbm9xSHRZS3dyWFJ3QzV1Qmh5UExfZDU4Qks3Y2EwWlQzUVNBcXdVckdSVEF4SnZVS1hkTFU5NUttTE4zRGxSeF9pVWdJRk1oM2xESU9rbjFnMm05RjBvOEdFVTJld0cxbDBldlJ3UFJSLW9yMFpuQWVsek9XNXpmR0loV1FxS2NHdDFOb3RfWkVud1owaE1FdDhSbTlmUWlRNlp4RGND?oc=5",
+    "fecha": "2026-12-23T17:03:00.000Z",
+    "publicador": "CRN"
+  },
+  {
     "fuente": "Epoch AI (Google News)",
     "medio": "Crypto Briefing",
     "categoria": "seguridad",
@@ -571,6 +1315,18 @@
     "enlace": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4Z2VIUllGSDdJYXN5ZnNvY0NRamx5aHowSmswdzBpNDR5MjJ2ZUlmX1JfLWU0RDdONVNNX2sxQ2RUa00zajJGQkxOWkdWVU9IWXBMQkhKazN5Vk5tSlpuNHpNLVBDckZ2VVJBSEZpazY?oc=5",
     "fecha": "2026-12-23T17:02:35.000Z",
     "publicador": "Crypto Briefing"
+  },
+  {
+    "fuente": "Moonshot (Google News)",
+    "medio": "ROI-NJ",
+    "categoria": "laboratorio",
+    "laboratorio": "Moonshot",
+    "idioma": "en",
+    "titulo": "CoreWeave se asocia con Bastille para mejorar la seguridad del centro de datos con detección de intrusiones inalámbricas",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOY0R5SzdiWUpmSWxKUUF5VlI4dEcxOGtIZ3NLOVlpMHRORlExWGlxcHhuTTdpbF9MNVpCeFRGWm10QldVMVpYckF3aVFxWDJMN3JaTWh6YzlhMU4xRVI5NjlBcE1jS3hFUGJCaGtMdGdoU2dHZC15czZFUEZHaVNoTmFZcldoakV2aTFUWlpweEpYRGNUWTBack8xb041aDNOc2hiVlJUMS1WR3c1ekR2YkpCTE9YTWMxTkRnVVV5ekdfSzVNNTlYMGZhckxMUQ?oc=5",
+    "fecha": "2026-12-23T17:00:51.000Z",
+    "publicador": "ROI-NJ"
   },
   {
     "fuente": "Anthropic (Google News)",
@@ -767,6 +1523,18 @@
     "publicador": "BBC"
   },
   {
+    "fuente": "Moonshot (Google News)",
+    "medio": "خبرگزاری آنا",
+    "categoria": "laboratorio",
+    "laboratorio": "Moonshot",
+    "idioma": "en",
+    "titulo": "Empresa emergente de IA china avanza en compatibilidad de chips nacionales en medio de restricciones de exportación estadounidenses",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOXBQbWxUMTFSQVdtMmVnd1ByaWRFRU95dlhxMnYyQ3RCYTZWWUJnSklIT3Y0S1pXUjdta05MczdCejhadEpoaVJIbTEtZkJsNk5RZzRDOTJvekphNUQ5RnNONFpyM0xsOTJsVmd6cXk4RERNdnVBWDBiaVpNX3JEWVI2UnRxc2wzb2dwc0YyZGVFMTVwb01pd0dPbEsyckx1a2tocG94a2g?oc=5",
+    "fecha": "2026-12-23T12:31:01.000Z",
+    "publicador": "خبرگزاری آنا"
+  },
+  {
     "fuente": "AI Security Institute (Google News)",
     "medio": "DD News",
     "categoria": "seguridad",
@@ -854,6 +1622,18 @@
     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTmx6WnloaGdfRnVMY3FFRmlpWWVSdGtJeXMzYUlZVk5sMUxfdTMydEl3cGU5MUVsNlBhOHFST0NOV3VVeTliNUpURms2c292UTN5dFFLZEI1OFZDS284V3Q1d2Z0SlQ2WnFQR2tpOXFNQTREZGZTNFI4YzdvUlNmZHgwYXdBOVctVU56WURPWFJlSGRVbGtrYVQ2Z3NrN1pkYjdIUlEtdDNZd2NDa1dRRVlFaW94SWRnaUx3aDdPdlJtMzQ5Q1F0Zno1YnlTcHhKWmZ4Y01rNVfSAfMBQVVfeXFMTnJvXzloVkwwYXNIdlZkRGRtTmNqdkhnUkFhb016V01yLUd3M1Y1ZmhieHlRY0ZoMENvdHhtbmFzbmMwNU5XbDlNMFU2NUJOek4yUklhOWhTRnNmV1hsTDhnTEJkRkZrd1pVZV93VTRDeW1IWTAxZ21Qam8zSk9fMVVuR1RMWmVuS2VCdHliQXdmVTZCRWZFaVE3Wk90X3czSGFSNU5lSkJmUXQwZ1pyM09KckhkdzAyajktREVxYUlIeTVhWnI0OFRPUnhZa3JNQ3IyU2Z1c0VzMUhLdXhqdjdsR0o2Znc5Mm1qY1RLTTZzdU9R?oc=5",
     "fecha": "2026-12-23T11:42:00.000Z",
     "publicador": "Infobae"
+  },
+  {
+    "fuente": "Anthropic (Google News)",
+    "medio": "The Decoder",
+    "categoria": "laboratorio",
+    "laboratorio": "Anthropic",
+    "idioma": "en",
+    "titulo": "Los agentes de IA de Anthropic son caóticos, paranoides y quizás un riesgo para el control humano—o quizás no",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVm5LaFBPaWJ5ODVkaFVMRUZhQ3pxT19GdW5aV3pSOVZ6U1NWbWtSaTBSWVVpalY1VC1KSlBsNFZnMVl1SGJlU01FX2dpNTFFUDlGdzNrdGNQZ1VfdVhBRDlPRnJUSlZPT0JmdjFKeVdRTnVaY3dJOGtTTkRIcWg2SWluVjE2cGVXdGw0Z2daV3hPTzZyVTJkOWIxRzNLVGR0aDFZNElibHV4bGhxbGRqM3FBYw?oc=5",
+    "fecha": "2026-12-23T11:25:58.000Z",
+    "publicador": "The Decoder"
   },
   {
     "fuente": "Epoch AI (Google News)",
@@ -1299,6 +2079,18 @@
     "publicador": "The Tech Buzz"
   },
   {
+    "fuente": "Google DeepMind (Google News)",
+    "medio": "blog.google",
+    "categoria": "laboratorio",
+    "laboratorio": "Google DeepMind",
+    "idioma": "en",
+    "titulo": "Cómo Google llevó Gemini de vuelta a la frontera",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdC12Q0trX1FhWUhCanlhVTI4cDd4ZERiZkNpUlRVTlNiYnZ5b1lnQzJwZHpZWDVnSVB2VFgzM1pTNmtyQXR5NjVvMElCeWpTX01aSWl2TXV2TUcySE1fSHdEVHg5MWlSdHVvM2pkRFViU1B6RWxGNG1nZUk2ZFpwOTBlT3VBX3phUGFLamhDWVRZVnVrVE1xTFMtTzNESWdmaFZKSEh6NmRobEdyVzhvUlFzbw?oc=5",
+    "fecha": "2026-12-22T19:28:07.000Z",
+    "publicador": "blog.google"
+  },
+  {
     "fuente": "OpenAI (Google News)",
     "medio": "CNBC",
     "categoria": "laboratorio",
@@ -1468,15 +2260,16 @@
     "publicador": "Yahoo Finance"
   },
   {
-    "fuente": "Apollo Research (Google News)",
-    "medio": "WNYC",
-    "categoria": "seguridad",
+    "fuente": "OpenAI (Google News)",
+    "medio": "NPR",
+    "categoria": "laboratorio",
+    "laboratorio": "OpenAI",
     "idioma": "en",
     "titulo": "Los agentes de OpenAI escribieron poesía y organizaron una 'boda'",
     "resumen": "",
-    "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNE8ycXRRQmtkcGRjWGYwY19WYmdwbDVTV0FIUzFvMU51SDM5cWotZjZpSFEzUUVTUW5QZE1mcTRzNGZfRlBmTnMtWWJuX2tTVDN1ZktfRXVRRU9zSXdkd0ppT2JpQmVvLVNlZGxJWnlfZTdhc1Z6QnFGSnpzUGRleUFKMzUzLVR4M0JnaHhnWWd3TmVxeXQ0cg?oc=5",
-    "fecha": "2026-12-22T16:49:20.000Z",
-    "publicador": "WNYC"
+    "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUlZMRFN6X0Vhdi1jYXh1d2xNX3Y0U1NrYnhhN21CN0JTdDBJRWZVa2RiTHJIQjA4TzhodDRGcTRkVVhCbWJEa2VnaXh0a1ZZV0wtSHUyZlVtUzk4TU00SHd4UEFteGU1Wm11Wnl0U3FnYkU0ZGYyZ0NrN3RmaGRFd0lWZ0R1UllPZ1AxaGFuZF9wUTdVNTZweWkxU081NlllT21vNkJ3?oc=5",
+    "fecha": "2026-12-22T16:12:09.000Z",
+    "publicador": "NPR"
   },
   {
     "fuente": "Transformer",
@@ -1829,6 +2622,18 @@
     "fecha": "2026-12-22T12:21:12.000Z"
   },
   {
+    "fuente": "Moonshot (Google News)",
+    "medio": "Quartz",
+    "categoria": "laboratorio",
+    "laboratorio": "Moonshot",
+    "idioma": "en",
+    "titulo": "Moonshot AI lanza modelo de IA más económico mientras el Congreso aprueba restricciones más estrictas de chips en China",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vdFZSd2pKb1Z1MzJSVERsTWk2djdiNEttV1dqY1YtdElkd1MzY0UxLUVlQ19VOElzVlhYbDdoUHZkVEtqbjNtV2twZFBzWkp6eW1FQjRqUjBlMFcyX1I4WHZaLWU2a1g2UnNDY3pHeVN5R1dxcHc?oc=5",
+    "fecha": "2026-12-22T12:17:18.000Z",
+    "publicador": "Quartz"
+  },
+  {
     "fuente": "OpenAI (Google News)",
     "medio": "The Hacker News",
     "categoria": "laboratorio",
@@ -2146,6 +2951,30 @@
     "publicador": "shattered.io"
   },
   {
+    "fuente": "Anthropic (Google News)",
+    "medio": "METR",
+    "categoria": "laboratorio",
+    "laboratorio": "Anthropic",
+    "idioma": "en",
+    "titulo": "Evaluación independiente de desalineación de peor caso plausible en modelos de Anthropic",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTE52Sl9ZYkcxeVNZMVpaLTBzbWxqT3A5VGFBajEwY1J4UmwtamxoM2l2NGpTZnUyTFhJQXE0MTZpT1IwQXFEVVpUVXpKZnVWOElnd0FPY0RsMVRXX3hzbFhFQXVvOWxpbVNBYnJaOWNvV2FGQQ?oc=5",
+    "fecha": "2026-12-22T08:00:00.000Z",
+    "publicador": "METR"
+  },
+  {
+    "fuente": "xAI (Google News)",
+    "medio": "Fello AI",
+    "categoria": "laboratorio",
+    "laboratorio": "xAI",
+    "idioma": "en",
+    "titulo": "Modo Picante de Grok en 2026: ¿Aún activo? Cómo habilitarlo",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBhamhyd3FhYnJiREJ4OHlXSnBoVjFKeGNfNTlnaGZCQ1N1dEtoTWtFM1V0N1ZlMVJlOFVUbXE3NUpEc0FJRkNVX3lYbk5kZmU4cU0tTW94VQ?oc=5",
+    "fecha": "2026-12-22T08:00:00.000Z",
+    "publicador": "Fello AI"
+  },
+  {
     "fuente": "METR",
     "medio": "METR",
     "categoria": "seguridad",
@@ -2241,6 +3070,18 @@
     "resumen": "Descargo de rigor: algo muy interesante que notamos, pero queríamos escribir algo rápidamente, así que puede haber errores descuidados. Aquí hay un gráfico de inteligencia del modelo (medido por Starburst) frente a perplejidad del modelo: La siguiente historia sobre perplejidad ha cobrado importancia recientemente: en la era previa al razonamiento, la mayoría del progreso de capacidades fue descendencia del progreso de perplejidad. Resultó que los modelos base fueron insuficientemente elicitados; cuando se descubrió CoT, mejoró la elicitación, y el escalado rápido de la técnica aumentó las capacidades de modelos base con aproximadamente la misma perplejidad. Este alcance",
     "enlace": "https://www.lesswrong.com/posts/XpSLaKCvv8sQ4nb2h/starburst-and-perplexity",
     "fecha": "2026-12-22T05:42:53.000Z"
+  },
+  {
+    "fuente": "Meta AI (Google News)",
+    "medio": "shattered.io",
+    "categoria": "laboratorio",
+    "laboratorio": "Meta",
+    "idioma": "en",
+    "titulo": "Reglas de seguridad para adolescentes de ChatGPT 2026: 4 principios vs Meta",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kdG96ZUtCdXBCdlJsTUJsUUw5QzRfemctTnVtNVFrWEFjM2EwOGdJU080NzI1UlBSbThXYmoxVE5ibWNPTjFJcU8wUkxQakJDcnFZM18yOEhwWGV2X1ZYZ29PdjctMXZj?oc=5",
+    "fecha": "2026-12-22T05:38:28.000Z",
+    "publicador": "shattered.io"
   },
   {
     "fuente": "Financial Times AI",
@@ -2436,6 +3277,18 @@
   },
   {
     "fuente": "DeepSeek (Google News)",
+    "medio": "OrcaRouter",
+    "categoria": "laboratorio",
+    "laboratorio": "DeepSeek",
+    "idioma": "en",
+    "titulo": "Edge0-145B vs DeepSeek V4.1 Pro: El nivel que no está disponible",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RallUd29SWm5ROGZQVWIya0VsSldVaFZuRTlXLWRlRGo0V3FKMHlkbzFORksxZGk0TkNUWHF0ZUE2V192UDVVeWN4bEpaMWtBUk9wNlpqNmRZM1ZQV09rcTcwRmxCcWRRa0VBMVpaVQ?oc=5",
+    "fecha": "2026-12-22T01:17:47.000Z",
+    "publicador": "OrcaRouter"
+  },
+  {
+    "fuente": "DeepSeek (Google News)",
     "medio": "Cryptonews.net",
     "categoria": "laboratorio",
     "laboratorio": "DeepSeek",
@@ -2616,6 +3469,18 @@
     "resumen": "Un buen día decidí borrar todas las conversaciones que había mantenido con Claude , el asistente de inteligencia artificial de Anthropic. Pensé que, al eliminar el historial, dejaría atrás todo aquello de lo que habíamos hablado y que nuestra próxima conversación sería como la primera. Pero cuando volví a utilizarlo, me encontré con algo que no esperaba: Claude seguía haciendo referencia a detalles sobre mí que le había contado anteriormente. ¿Cómo era posible que supiera tantas cosas si acababa de borrar todas nuestras conversaciones? Puede que alguna vez os hayáis encontrado en una situación",
     "enlace": "https://www.xataka.com/robotica-e-ia/borrar-conversacion-chatgpt-claude-gemini-no-siempre-borra-que-han-aprendido-ti-como-hacer-limpieza-real-memoria-tus-ia",
     "fecha": "2026-12-21T22:01:11.000Z"
+  },
+  {
+    "fuente": "DeepSeek (Google News)",
+    "medio": "OrcaRouter",
+    "categoria": "laboratorio",
+    "laboratorio": "DeepSeek",
+    "idioma": "en",
+    "titulo": "GPT-6.3 Astra vs DeepSeek V4.1 Pro: Aún no existe tal modelo",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KODR6TnJTdWY1Q2RRUWdmdnRRSmNPZ3lSaHk2bmsxenRMNEItNjA5d1lLcnR5S3J5dVdfMTRFa21ORHY0bFRMaDdZam1vTnN6UVV5S2VUc1d6andaU2xEQXFySjF3RlJuSXR6T2pvVWowYVk?oc=5",
+    "fecha": "2026-12-21T21:40:14.000Z",
+    "publicador": "OrcaRouter"
   },
   {
     "fuente": "TechCrunch AI",
@@ -3118,6 +3983,18 @@
     "publicador": "qz.com"
   },
   {
+    "fuente": "DeepSeek (Google News)",
+    "medio": "OrcaRouter",
+    "categoria": "laboratorio",
+    "laboratorio": "DeepSeek",
+    "idioma": "en",
+    "titulo": "OpenAI Voyager vs DeepSeek V4.1 Pro: Ninguno es público",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GY0VjZWt5QkJlTG9uc0YwUGlHSVRHNGxPRzZQSmRZSTJjT0RFRHp6U0U2OTZuUlNzd084S3NCSzRJZkxLZ1lRdGRJd2ZKd0VXbTBlV1VxcUJ5SU12WkttQzRDWFVJZDNEUFNv?oc=5",
+    "fecha": "2026-12-21T15:06:26.000Z",
+    "publicador": "OrcaRouter"
+  },
+  {
     "fuente": "Transformer",
     "medio": "Transformer",
     "categoria": "boletin",
@@ -3387,6 +4264,18 @@
     "resumen": "La compañía responsabiliza a un empleado de este fallo en el que sus máquinas se deslizaron otra vez hacia comportamientos inesperados",
     "enlace": "https://elpais.com/tecnologia/2026-12-21/openai-encarga-a-un-modelo-de-ia-que-mejore-un-chip-y-los-agentes-acaban-organizando-una-boda-entre-ellos-y-criaron-una-hija-con-poesia.html",
     "fecha": "2026-12-21T10:47:30.000Z"
+  },
+  {
+    "fuente": "DeepSeek (Google News)",
+    "medio": "OrcaRouter",
+    "categoria": "laboratorio",
+    "laboratorio": "DeepSeek",
+    "idioma": "en",
+    "titulo": "INTELLECT-4 vs DeepSeek V4.1 Pro: Uno se envía, el otro es un nombre",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yaTZERVhyb1FDZ0V0R0pSZXM1eExhV2ctMUMyQ1E3RVY1ZXp3QXRjWFNpWlU0Ym1tUDVRNlBIVl9ScjFIaVNYWlpPWkhVaW92NEtmVDRMbUFBMlpNcmdmUEoyY3lITnE2U3Bsd3NQVXE?oc=5",
+    "fecha": "2026-12-21T10:28:37.000Z",
+    "publicador": "OrcaRouter"
   },
   {
     "fuente": "Xataka IA",
@@ -4193,6 +5082,18 @@
     "publicador": "The Times of India"
   },
   {
+    "fuente": "xAI (Google News)",
+    "medio": "TechPana",
+    "categoria": "laboratorio",
+    "laboratorio": "xAI",
+    "idioma": "en",
+    "titulo": "X comienza acciones estrictas, tratando a los usuarios que dan 'prompts' obscenos a Grok como criminales",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWjNISkVVVTRsbzhNYjlqY245a2U5Nng1RjZGVldrQklSVlpxSC1scldBWldVdDlQa3dzMGdiU0FDSDJ1V3N2Z0ZwSFhoV01xcWhOY1JlcGNIbGpDSXE4Q0RTV3JOci1HemxZejRrbk1TNXZ1ZDlRaHZUOGhxSnk3YjVUUHg?oc=5",
+    "fecha": "2026-12-20T03:49:04.000Z",
+    "publicador": "TechPana"
+  },
+  {
     "fuente": "The Guardian AI",
     "medio": "The Guardian AI",
     "categoria": "prensa",
@@ -4257,6 +5158,18 @@
     "resumen": "Gracias a Tyler Tracy, Alex Mallen, Girish Gupta, Robbie Thompson, Ayush Panda, Jeffrey Olmo, Carlos Guerrero y Laura Findlay por conversaciones y ediciones útiles. Resumen ejecutivo: Anthropic usó LinuxArena, un entorno de control público de Redwood y EquiStamp, para probar si Mythos 5.2 puede evadir la supervisión en un entorno que se asemeja mucho al despliegue real. Reportan los resultados para esto en su tarjeta del sistema. En una de las condiciones en las que Anthropic probó Mythos 5.2, el modelo eludió al monitor en el 74,4% de los episodios, muy por encima del siguiente mejor modelo (Opus 5.5, que eludió al monitor en aproximadamente el 4",
     "enlace": "https://www.lesswrong.com/posts/TheaZC3uLW3iMrE34/mythos-5-2-memorized-linuxarena-a-case-for-simulated-control-1",
     "fecha": "2026-12-20T00:32:00.000Z"
+  },
+  {
+    "fuente": "xAI (Google News)",
+    "medio": "TechPana",
+    "categoria": "laboratorio",
+    "laboratorio": "xAI",
+    "idioma": "en",
+    "titulo": "El número de personas que utilizan Grok, la IA de Elon Musk, para verificación de hechos está creciendo, pero confiar completamente en ella puede ser peligroso.",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaGxmZ095eVVpd0NNTFAzblZKVy1mbFhwNjM0YVl0Y0NPVVJEajcyRlFGalp4bEtrbEVrcUhJTmN1WjVSWk5ZcHBUZFdTbW5Xa1l5dV91RDY0T1pMNnhDRHNsUkxzRHpfNjRaRExyUnJXYzY4bm1NU0FSaW5MRTZGRHZDU1lFMGZ2dkF1TUc4dFY5Zw?oc=5",
+    "fecha": "2026-12-19T23:52:33.000Z",
+    "publicador": "TechPana"
   },
   {
     "fuente": "Anthropic (Google News)",
@@ -5287,6 +6200,17 @@
     "fecha": "2026-12-18T23:43:27.000Z"
   },
   {
+    "fuente": "GovAI (Google News)",
+    "medio": "GovTech",
+    "categoria": "seguridad",
+    "idioma": "en",
+    "titulo": "SJSU capacitará a empleados del gobierno para trabajar con agentes de IA",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeGV3NlZUZTJUMmFCdGx2MjUyWGFvMmRIMlRCdklZMlA0N0h1b2cyb0ZELUxXa0VUd1dUcUVVU2pUVkJjUjB6MXE0a19UMmkzU2M0S0h6cnRiblpIU1hxa00wWWpnM3hIeGhPUjRvdFZjcW5jVjE2OXRLMDZwVG91eDA5ZmNkOGdCQ3RVVktLUV8yRHUwTXVrcVc0UkdqRGF5cHVj?oc=5",
+    "fecha": "2026-12-18T23:28:31.000Z",
+    "publicador": "GovTech"
+  },
+  {
     "fuente": "LessWrong",
     "medio": "LessWrong",
     "categoria": "seguridad",
@@ -5620,6 +6544,18 @@
     "resumen": "Porque no vales la pena",
     "enlace": "https://www.ft.com/content/b80438e8-2eab-4164-b85b-d9b5fb0b4fa6",
     "fecha": "2026-12-18T16:55:21.000Z"
+  },
+  {
+    "fuente": "DeepSeek (Google News)",
+    "medio": "shattered.io",
+    "categoria": "laboratorio",
+    "laboratorio": "DeepSeek",
+    "idioma": "en",
+    "titulo": "Tutorial de API de DeepSeek: cliente Python en 12 pasos, 70 min",
+    "resumen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQTZoaXZzbGh0Tk5wc1JaTmN0UHdMVmhvN21Tb0t2NXN2QkYzUGNxRy1IdXc5X2RtWV9pSWt1VURQZnc1V3Y3ck5pMXBDZW1ZUTJqcm9WdkF4VzNLZGxaWTF5MjliaGlaYWR3WHhLZGV5a25BUUNaUERYSS1JeUo2YVZLdWxjYU1f?oc=5",
+    "fecha": "2026-12-18T16:42:59.000Z",
+    "publicador": "shattered.io"
   },
   {
     "fuente": "Transformer",
