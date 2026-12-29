@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-28T18:49:46.129Z",
+  "generado": "2026-12-29T16:21:12.052Z",
   "ventanaDias": 7,
   "feeds": [
     {
@@ -45,7 +45,7 @@
     {
       "nombre": "Moonshot (Google News)",
       "categoria": "laboratorio",
-      "items": 42
+      "items": 45
     },
     {
       "nombre": "DeepSeek (Google News)",
@@ -105,7 +105,7 @@
     {
       "nombre": "GovAI (Google News)",
       "categoria": "seguridad",
-      "items": 6
+      "items": 7
     },
     {
       "nombre": "Apollo Research (Google News)",
@@ -115,7 +115,7 @@
     {
       "nombre": "AI Security Institute (Google News)",
       "categoria": "seguridad",
-      "items": 40
+      "items": 31
     },
     {
       "nombre": "AI Safety Newsletter (CAIS)",
@@ -215,12 +215,12 @@
     {
       "nombre": "Regulación IA: Guatemala (Google News)",
       "categoria": "regulacion",
-      "items": 16
+      "items": 19
     },
     {
       "nombre": "Regulación IA: Honduras (Google News)",
       "categoria": "regulacion",
-      "items": 16
+      "items": 12
     },
     {
       "nombre": "Regulación IA: El Salvador (Google News)",
@@ -230,17 +230,17 @@
     {
       "nombre": "Regulación IA: Nicaragua (Google News)",
       "categoria": "regulacion",
-      "items": 10
+      "items": 11
     },
     {
       "nombre": "Regulación IA: Costa Rica (Google News)",
       "categoria": "regulacion",
-      "items": 27
+      "items": 36
     },
     {
       "nombre": "Regulación IA: Panamá (Google News)",
       "categoria": "regulacion",
-      "items": 16
+      "items": 50
     },
     {
       "nombre": "Regulación IA: Cuba (Google News)",
@@ -255,7 +255,7 @@
     {
       "nombre": "Regulación IA: Puerto Rico (Google News)",
       "categoria": "regulacion",
-      "items": 30
+      "items": 27
     },
     {
       "nombre": "Regulación IA: Colombia (Google News)",
@@ -280,7 +280,7 @@
     {
       "nombre": "Regulación IA: Bolivia (Google News)",
       "categoria": "regulacion",
-      "items": 50
+      "items": 49
     },
     {
       "nombre": "Regulación IA: Chile (Google News)",
@@ -295,17 +295,17 @@
     {
       "nombre": "Regulación IA: Uruguay (Google News)",
       "categoria": "regulacion",
-      "items": 48
+      "items": 41
     },
     {
       "nombre": "Regulación IA: Paraguay (Google News)",
       "categoria": "regulacion",
-      "items": 36
+      "items": 27
     },
     {
       "nombre": "Regulación IA: Guinea Ecuatorial (Google News)",
       "categoria": "regulacion",
-      "items": 10
+      "items": 7
     },
     {
       "nombre": "Regulación IA: AESIA (Google News)",
@@ -315,7 +315,7 @@
     {
       "nombre": "Regulación IA: institutos de seguridad (Google News)",
       "categoria": "regulacion",
-      "items": 6
+      "items": 5
     },
     {
       "nombre": "Regulación IA: América Latina (Google News)",
@@ -326,28 +326,28 @@
   "feedsVacios": [],
   "feedsCaidos": [],
   "ultimas24h": {
-    "enFeeds": 178,
-    "quePasanFiltro": 46,
-    "publicadas": 44
+    "enFeeds": 225,
+    "quePasanFiltro": 56,
+    "publicadas": 54
   },
   "descartes": {
     "sinFecha": 1,
-    "fueraDeVentana": 1024,
-    "prensaSinCoincidencia": 123,
-    "regulacionSinCoincidencia": 444,
-    "duplicadas": 15,
+    "fueraDeVentana": 1087,
+    "prensaSinCoincidencia": 116,
+    "regulacionSinCoincidencia": 467,
+    "duplicadas": 11,
     "duplicadasTrasTraducir": 0
   },
   "traduccion": {
     "modelo": "claude-haiku-4-5-20251001",
     "yaEnEspanol": 29,
-    "deCache": 259,
-    "traducidas": 72,
+    "deCache": 212,
+    "traducidas": 58,
     "fallidas": 0,
     "llamadas": 2,
     "tokens": {
-      "entrada": 6131,
-      "salida": 6548
+      "entrada": 5633,
+      "salida": 6085
     }
   }
 }
