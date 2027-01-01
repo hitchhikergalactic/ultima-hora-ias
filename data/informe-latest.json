@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-31T16:11:20.418Z",
+  "generado": "2027-01-01T16:30:08.323Z",
   "ventanaDias": 7,
   "feeds": [
     {
@@ -10,7 +10,8 @@
     {
       "nombre": "Google DeepMind Blog",
       "categoria": "laboratorio",
-      "items": 50
+      "items": 0,
+      "error": "Non-whitespace before first tag. Line: 0 Column: 1 Char: \u001f"
     },
     {
       "nombre": "Mistral AI",
@@ -45,7 +46,7 @@
     {
       "nombre": "Moonshot (Google News)",
       "categoria": "laboratorio",
-      "items": 30
+      "items": 29
     },
     {
       "nombre": "DeepSeek (Google News)",
@@ -100,22 +101,22 @@
     {
       "nombre": "Miles Brundage (Google News)",
       "categoria": "seguridad",
-      "items": 12
+      "items": 11
     },
     {
       "nombre": "GovAI (Google News)",
       "categoria": "seguridad",
-      "items": 6
+      "items": 5
     },
     {
       "nombre": "Apollo Research (Google News)",
       "categoria": "seguridad",
-      "items": 8
+      "items": 7
     },
     {
       "nombre": "AI Security Institute (Google News)",
       "categoria": "seguridad",
-      "items": 28
+      "items": 26
     },
     {
       "nombre": "AI Safety Newsletter (CAIS)",
@@ -215,12 +216,12 @@
     {
       "nombre": "Regulación IA: Guatemala (Google News)",
       "categoria": "regulacion",
-      "items": 12
+      "items": 9
     },
     {
       "nombre": "Regulación IA: Honduras (Google News)",
       "categoria": "regulacion",
-      "items": 12
+      "items": 11
     },
     {
       "nombre": "Regulación IA: El Salvador (Google News)",
@@ -230,17 +231,17 @@
     {
       "nombre": "Regulación IA: Nicaragua (Google News)",
       "categoria": "regulacion",
-      "items": 14
+      "items": 11
     },
     {
       "nombre": "Regulación IA: Costa Rica (Google News)",
       "categoria": "regulacion",
-      "items": 35
+      "items": 37
     },
     {
       "nombre": "Regulación IA: Panamá (Google News)",
       "categoria": "regulacion",
-      "items": 36
+      "items": 38
     },
     {
       "nombre": "Regulación IA: Cuba (Google News)",
@@ -255,7 +256,7 @@
     {
       "nombre": "Regulación IA: Puerto Rico (Google News)",
       "categoria": "regulacion",
-      "items": 35
+      "items": 36
     },
     {
       "nombre": "Regulación IA: Colombia (Google News)",
@@ -280,7 +281,7 @@
     {
       "nombre": "Regulación IA: Bolivia (Google News)",
       "categoria": "regulacion",
-      "items": 45
+      "items": 43
     },
     {
       "nombre": "Regulación IA: Chile (Google News)",
@@ -295,27 +296,27 @@
     {
       "nombre": "Regulación IA: Uruguay (Google News)",
       "categoria": "regulacion",
-      "items": 38
+      "items": 35
     },
     {
       "nombre": "Regulación IA: Paraguay (Google News)",
       "categoria": "regulacion",
-      "items": 24
+      "items": 18
     },
     {
       "nombre": "Regulación IA: Guinea Ecuatorial (Google News)",
       "categoria": "regulacion",
-      "items": 4
+      "items": 5
     },
     {
       "nombre": "Regulación IA: AESIA (Google News)",
       "categoria": "regulacion",
-      "items": 10
+      "items": 8
     },
     {
       "nombre": "Regulación IA: institutos de seguridad (Google News)",
       "categoria": "regulacion",
-      "items": 4
+      "items": 3
     },
     {
       "nombre": "Regulación IA: América Latina (Google News)",
@@ -323,31 +324,35 @@
       "items": 50
     }
   ],
-  "feedsVacios": [],
-  "feedsCaidos": [],
+  "feedsVacios": [
+    "Google DeepMind Blog"
+  ],
+  "feedsCaidos": [
+    "Google DeepMind Blog"
+  ],
   "ultimas24h": {
-    "enFeeds": 188,
-    "quePasanFiltro": 54,
-    "publicadas": 53
+    "enFeeds": 163,
+    "quePasanFiltro": 51,
+    "publicadas": 50
   },
   "descartes": {
     "sinFecha": 0,
-    "fueraDeVentana": 1093,
-    "prensaSinCoincidencia": 117,
-    "regulacionSinCoincidencia": 449,
-    "duplicadas": 12,
+    "fueraDeVentana": 1010,
+    "prensaSinCoincidencia": 119,
+    "regulacionSinCoincidencia": 457,
+    "duplicadas": 9,
     "duplicadasTrasTraducir": 1
   },
   "traduccion": {
     "modelo": "claude-haiku-4-5-20251001",
-    "yaEnEspanol": 27,
-    "deCache": 172,
-    "traducidas": 69,
+    "yaEnEspanol": 25,
+    "deCache": 169,
+    "traducidas": 79,
     "fallidas": 0,
     "llamadas": 2,
     "tokens": {
-      "entrada": 6179,
-      "salida": 6372
+      "entrada": 6326,
+      "salida": 6576
     }
   }
 }
